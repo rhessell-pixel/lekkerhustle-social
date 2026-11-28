@@ -1,0 +1,146 @@
+{
+ "reel1": {
+  "photo": "handwritten thank you card",
+  "frames": [
+   {
+    "s": "Your last customer",
+    "b": "Who sent them",
+    "h": "YOUR WAY?",
+    "u": "And did you thank them?"
+   },
+   {
+    "s": "First",
+    "b": "Ask every new customer",
+    "h": "HOW THEY HEARD",
+    "u": "Then write the answer down"
+   },
+   {
+    "s": "Then",
+    "b": "Say thank you",
+    "h": "PERSONALLY",
+    "u": "A short message is a good start"
+   },
+   {
+    "s": "Make it easy",
+    "b": "Give them something",
+    "h": "TO FORWARD",
+    "u": "A card, a link or your number"
+   },
+   {
+    "s": "Be specific",
+    "b": "Say exactly who",
+    "h": "YOU HELP",
+    "u": "Easier to pass on than \"send me business\""
+   },
+   {
+    "s": "Your turn",
+    "b": "Comment how",
+    "h": "THEY FIND YOU"
+   }
+  ],
+  "caption": "Who sent your last customer your way?\n\nAsk every new customer how they heard about you, then thank the person who sent them.\n\nComment how most people find your business, or ask us your question.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ },
+ "reel2": {
+  "photo": "hairdresser styling hair salon",
+  "frames": [
+   {
+    "s": "Got a kind message?",
+    "b": "Ask before you",
+    "h": "POST IT",
+    "u": "A private thank-you is not permission"
+   },
+   {
+    "s": "Show them",
+    "b": "The exact words",
+    "h": "YOU WILL USE",
+    "u": "And where they will appear"
+   },
+   {
+    "s": "Agree",
+    "b": "How their name",
+    "h": "WILL SHOW",
+    "u": "Full name, first name or initials"
+   },
+   {
+    "s": "Hide",
+    "b": "Numbers, faces and",
+    "h": "PRIVATE DETAILS",
+    "u": "Unless they have agreed to share them"
+   },
+   {
+    "s": "Keep it honest",
+    "b": "Only use",
+    "h": "REAL WORDS",
+    "u": "From real customers. Never write praise for them"
+   },
+   {
+    "s": "Save this",
+    "b": "Check before",
+    "h": "YOU SHARE"
+   }
+  ],
+  "caption": "Got a kind message from a customer? Ask before you post it.\n\nShow them the words, where they will appear and how their name will show. No reply is not a yes.\n\nSave this for your next happy customer.\n\n#smallbusinessSA #sidehustleSA #entrepreneurSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "two people handshake outdoors",
+  "slides": [
+   {
+    "kind": "cover",
+    "small": "No suit needed",
+    "big": "GET KNOWN IN YOUR",
+    "hl": "OWN AREA",
+    "sub": "6 steps to local networking. Swipe."
+   },
+   {
+    "n": 1,
+    "tag": "Local networking",
+    "title": "Pick one aim",
+    "head": "Know what you are looking for.",
+    "body": "More referrals, a reliable supplier, a shared stall or advice. Your aim decides where you go."
+   },
+   {
+    "n": 2,
+    "tag": "Local networking",
+    "title": "Choose two places",
+    "head": "Show up regularly.",
+    "body": "Neighbouring shops, a local market, a school or sports event, or an online community group. Check the rules first."
+   },
+   {
+    "n": 3,
+    "tag": "Local networking",
+    "title": "Keep your intro short",
+    "head": "Two sentences is plenty.",
+    "body": "Say your name, what you do, who you help and where you work. Then ask about them."
+   },
+   {
+    "n": 4,
+    "tag": "Local networking",
+    "title": "Listen first",
+    "head": "Ask what is keeping them busy.",
+    "body": "Note one thing you can do to help, and ask before you hand over a flyer."
+   },
+   {
+    "n": 5,
+    "tag": "Local networking",
+    "title": "Follow up",
+    "head": "Do it within a few days.",
+    "body": "Send one short, personal message and do what you said you would do."
+   },
+   {
+    "n": 6,
+    "tag": "Local networking",
+    "title": "Track what works",
+    "head": "Ask how customers found you.",
+    "body": "After three months, keep the places that brought referrals, advice or good relationships."
+   },
+   {
+    "kind": "cta",
+    "small": "Want the full guide?",
+    "big": "LINK",
+    "hl": "IN BIO",
+    "sub": "Free guide on local networking."
+   }
+  ],
+  "caption": "You do not need a suit or a loud personality to network.\n\nSix steps: pick an aim, choose two places, introduce yourself, listen, follow up and track what works.\n\nLink in bio for the free guide.\n\n#smallbusinessSA #startupSA #entrepreneurSA #sidehustleSA #lekkerhustle"
+ }
+}
