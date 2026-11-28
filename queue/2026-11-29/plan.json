@@ -37,5 +37,25 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "handwritten thank you card",
+      "photographer": "Towfiqu barbhuiya",
+      "url": "https://www.pexels.com/photo/hands-holding-thank-you-note-and-envelope-11137527/"
+    },
+    {
+      "post": "reel2",
+      "query": "hairdresser styling hair salon",
+      "photographer": "Deni Priyo",
+      "url": "https://www.pexels.com/photo/close-up-of-women-hairdressing-10028673/"
+    },
+    {
+      "post": "carousel",
+      "query": "two people handshake outdoors",
+      "photographer": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/a-man-and-a-woman-shaking-hands-9301826/"
+    }
   ]
 }
