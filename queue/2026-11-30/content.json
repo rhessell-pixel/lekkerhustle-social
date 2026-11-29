@@ -1,0 +1,147 @@
+{
+ "reel1": {
+  "photo": "mop bucket clean floor",
+  "frames": [
+   {
+    "s": "Starting a business?",
+    "b": "\"I do cleaning\"",
+    "h": "IS TOO VAGUE",
+    "u": "Here is a clearer way to say it"
+   },
+   {
+    "s": "Use this line",
+    "b": "I help who,",
+    "h": "WHAT, WHERE",
+    "u": "Then add the result they get"
+   },
+   {
+    "s": "For example",
+    "b": "I clean flats",
+    "h": "BETWEEN TENANTS",
+    "u": "In Pretoria East, with a two-day turnaround"
+   },
+   {
+    "s": "Why it works",
+    "b": "Easier to price and",
+    "h": "EASIER TO REFER",
+    "u": "Start narrow. You can widen later"
+   },
+   {
+    "s": "Test it",
+    "b": "Read it to",
+    "h": "A FRIEND",
+    "u": "If they cannot repeat it back, simplify it"
+   },
+   {
+    "s": "Your turn",
+    "b": "Comment your",
+    "h": "ONE LINE"
+   }
+  ],
+  "caption": "\"I do cleaning\" is too vague to sell.\n\nSay who you help, with what, where and the result. If a friend can repeat it back, you are on the right track.\n\nComment your one line.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ },
+ "reel2": {
+  "photo": "small home desk workspace",
+  "frames": [
+   {
+    "s": "Starting from home?",
+    "b": "Check this before",
+    "h": "YOUR FIRST SALE",
+    "u": "Working from home still has rules"
+   },
+   {
+    "s": "Check 1",
+    "b": "Read your",
+    "h": "LEASE FIRST",
+    "u": "And body corporate rules. Some forbid trading or customer visits"
+   },
+   {
+    "s": "Check 2",
+    "b": "Ask your",
+    "h": "MUNICIPALITY",
+    "u": "Is your type of business allowed at your address?"
+   },
+   {
+    "s": "Check 3",
+    "b": "Selling food?",
+    "h": "ASK FIRST",
+    "u": "Check health requirements before you sell anything"
+   },
+   {
+    "s": "Check 4",
+    "b": "Phone your",
+    "h": "HOME INSURER",
+    "u": "Business equipment and stock may not be covered"
+   },
+   {
+    "s": "Know someone starting out?",
+    "b": "Send them",
+    "h": "THIS LIST",
+    "u": "And get the answers in writing"
+   }
+  ],
+  "caption": "Starting a business from home? Check the rules first.\n\nYour lease, your municipality, food and health requirements and your home insurance. Write down every answer.\n\nSend this to a friend who is starting out.\n\n#sidehustleSA #smallbusinessSA #startupSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "seedling growing in soil",
+  "slides": [
+   {
+    "kind": "cover",
+    "small": "Just started or about to?",
+    "big": "PLAN YOUR",
+    "hl": "FIRST YEAR",
+    "sub": "6 steps, month by month. Swipe."
+   },
+   {
+    "n": 1,
+    "tag": "First year",
+    "title": "Write one page",
+    "head": "Before month 1.",
+    "body": "What you sell and to whom, your costs and price, your hours and the most money you can afford to risk."
+   },
+   {
+    "n": 2,
+    "tag": "First year",
+    "title": "Months 1 to 3",
+    "head": "Prove it and record it.",
+    "body": "Test the offer with real buyers. Write down every sale and expense, and keep your receipts."
+   },
+   {
+    "n": 3,
+    "tag": "First year",
+    "title": "Months 4 to 6",
+    "head": "Get found. Bring people back.",
+    "body": "Keep your contact details current and follow up respectfully. In month 6, drop or change what is not working."
+   },
+   {
+    "n": 4,
+    "tag": "First year",
+    "title": "Months 7 to 9",
+    "head": "Improve the numbers.",
+    "body": "Recalculate your costs, check your prices, back up your key supplier and plan for your busy period."
+   },
+   {
+    "n": 5,
+    "tag": "First year",
+    "title": "Months 10 to 12",
+    "head": "Make it repeatable.",
+    "body": "Write down your main steps. Decide on help or equipment from your records. Set three aims for next year."
+   },
+   {
+    "n": 6,
+    "tag": "First year",
+    "title": "Check monthly",
+    "head": "Block one hour.",
+    "body": "Compare results with your plan, check upcoming official dates and pick no more than three actions."
+   },
+   {
+    "kind": "cta",
+    "small": "Want the full plan?",
+    "big": "LINK",
+    "hl": "IN BIO",
+    "sub": "Free guide to your first year in business."
+   }
+  ],
+  "caption": "Your first year does not need a perfect plan. It needs a next step each month.\n\nWrite one page, prove the offer, keep records and check in every month.\n\nLink in bio for the free guide.\n\n#entrepreneurSA #startupSA #smallbusinessSA #sidehustleSA #lekkerhustle"
+ }
+}
