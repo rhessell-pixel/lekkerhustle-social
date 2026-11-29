@@ -37,5 +37,13 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel2",
+      "query": "house keys on table",
+      "photographer": "Jakub Zerdzicki",
+      "url": "https://www.pexels.com/photo/miniature-model-houses-with-keys-on-desk-33305177/"
+    }
   ]
 }
