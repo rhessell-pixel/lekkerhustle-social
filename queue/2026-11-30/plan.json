@@ -37,5 +37,25 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "mop bucket clean floor",
+      "photographer": "SHVETS production",
+      "url": "https://www.pexels.com/photo/crop-housewife-cleaning-wooden-floor-at-home-7513158/"
+    },
+    {
+      "post": "reel2",
+      "query": "small home desk workspace",
+      "photographer": "Antonio Borriello",
+      "url": "https://www.pexels.com/photo/photo-of-macbook-air-on-a-table-next-to-house-plant-and-picture-frame-1297611/"
+    },
+    {
+      "post": "carousel",
+      "query": "seedling growing in soil",
+      "photographer": "AS Photography",
+      "url": "https://www.pexels.com/photo/closeup-photo-of-sprout-1002703/"
+    }
   ]
 }
