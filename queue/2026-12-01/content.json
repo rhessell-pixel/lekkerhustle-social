@@ -1,0 +1,140 @@
+{
+ "reel1": {
+  "photo": "shopkeeper checking phone",
+  "frames": [
+   {
+    "s": "Sent a quote?",
+    "b": "Do not let it",
+    "h": "GO QUIET",
+    "u": "Use one simple WhatsApp Business label"
+   },
+   {
+    "s": "Step 1",
+    "b": "Make a label called",
+    "h": "QUOTE SENT",
+    "u": "Add it as soon as your price goes out"
+   },
+   {
+    "s": "Step 2",
+    "b": "Check that list",
+    "h": "EVERY FEW DAYS",
+    "u": "See who is still waiting on you"
+   },
+   {
+    "s": "Step 3",
+    "b": "Follow up",
+    "h": "ONCE, POLITELY",
+    "u": "\"Did you get a chance to look at the quote?\""
+   },
+   {
+    "s": "Before your next quote",
+    "b": "Save",
+    "h": "THIS TIP"
+   }
+  ],
+  "caption": "A quote you never follow up can quietly become a lost job.\n\nLabel it \"Quote sent\" in WhatsApp Business, check the list and follow up politely after two or three days.\n\nSave this for your next quote.\n\n#smallbusinessSA #entrepreneurSA #sidehustleSA #lekkerhustle"
+ },
+ "reel2": {
+  "photo": "tradesman measuring wall tape",
+  "frames": [
+   {
+    "s": "Quote mistake",
+    "b": "Sending only",
+    "h": "A NUMBER",
+    "u": "Check these before you press send"
+   },
+   {
+    "s": "Check 1",
+    "b": "Say what is",
+    "h": "INCLUDED",
+    "u": "And what is not"
+   },
+   {
+    "s": "Check 2",
+    "b": "Add a",
+    "h": "VALID UNTIL DATE",
+    "u": "So you are not stuck with old prices"
+   },
+   {
+    "s": "Check 3",
+    "b": "State the",
+    "h": "DEPOSIT",
+    "u": "How much, when and how to pay"
+   },
+   {
+    "s": "Check 4",
+    "b": "Show them how",
+    "h": "TO SAY YES",
+    "u": "A reply, a signature or a deposit"
+   },
+   {
+    "s": "Know someone who quotes?",
+    "b": "Send them",
+    "h": "THIS CHECKLIST"
+   }
+  ],
+  "caption": "A price on its own is not a quote.\n\nSay what is included and what is not, how long it is valid, the deposit and how to accept.\n\nSend this to a friend who is starting out.\n\n#smallbusinessSA #startupSA #entrepreneurSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "florist wrapping bouquet counter",
+  "slides": [
+   {
+    "kind": "cover",
+    "small": "Same customers, different service",
+    "big": "TEAM UP WITH A",
+    "hl": "LOCAL BUSINESS",
+    "sub": "6 steps to a small, safe test. Swipe."
+   },
+   {
+    "n": 1,
+    "tag": "Local partners",
+    "title": "Give and get",
+    "head": "Know both sides.",
+    "body": "Write down what you want and what the other business gets. If their side is blank, you are asking for a favour."
+   },
+   {
+    "n": 2,
+    "tag": "Local partners",
+    "title": "Find your match",
+    "head": "Same customer, no competition.",
+    "body": "Think what people buy before or after buying from you. A home baker and a party decor supplier, for example."
+   },
+   {
+    "n": 3,
+    "tag": "Local partners",
+    "title": "Check them out",
+    "head": "Your name sits next to theirs.",
+    "body": "Visit as a customer, read public reviews and see how they handle complaints."
+   },
+   {
+    "n": 4,
+    "tag": "Local partners",
+    "title": "Ask small",
+    "head": "One idea, a set time.",
+    "body": "Suggest a four week test, such as recommending each other. Make it easy to say no."
+   },
+   {
+    "n": 5,
+    "tag": "Local partners",
+    "title": "Write it down",
+    "head": "Both of you confirm.",
+    "body": "Agree the dates, costs, bookings and how to stop. Do not hand over your customer list."
+   },
+   {
+    "n": 6,
+    "tag": "Local partners",
+    "title": "Review it",
+    "head": "Did it pay?",
+    "body": "Ask new customers how they heard about you. Then continue, change one thing or stop."
+   },
+   {
+    "kind": "cta",
+    "small": "Want the full guide?",
+    "big": "LINK",
+    "hl": "IN BIO",
+    "sub": "Free guide to partnering with local businesses."
+   }
+  ],
+  "caption": "Another local business may already know your next customer.\n\nPick one that does not compete with you, start with a small written test and see if it pays.\n\nLink in bio for the free guide.\n\n#smallbusinessSA #entrepreneurSA #startupSA #sidehustleSA #lekkerhustle"
+ }
+}
