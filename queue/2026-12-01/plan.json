@@ -37,5 +37,25 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "shopkeeper checking phone",
+      "photographer": "Kampus Production",
+      "url": "https://www.pexels.com/photo/a-person-using-a-pos-machine-6023608/"
+    },
+    {
+      "post": "reel2",
+      "query": "tradesman measuring wall tape",
+      "photographer": "Ksenia Chernaya",
+      "url": "https://www.pexels.com/photo/measuring-tape-on-empty-white-background-5691669/"
+    },
+    {
+      "post": "carousel",
+      "query": "florist wrapping bouquet counter",
+      "photographer": "Markus Winkler",
+      "url": "https://www.pexels.com/photo/flowers-and-papers-13711813/"
+    }
   ]
 }
