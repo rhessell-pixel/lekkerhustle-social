@@ -37,5 +37,19 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "colourful folded shirts shelf",
+      "photographer": "Atlantic Ambience",
+      "url": "https://www.pexels.com/photo/clothes-on-the-hangers-in-an-open-wardrobe-12945027/"
+    },
+    {
+      "post": "reel2",
+      "query": "contactless card reader phone",
+      "photographer": "Monstera Production",
+      "url": "https://www.pexels.com/photo/cutout-paper-illustration-of-payment-terminal-with-check-and-smartphone-5849594/"
+    }
   ]
 }
