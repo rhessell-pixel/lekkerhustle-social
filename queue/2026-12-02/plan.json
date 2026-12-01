@@ -37,25 +37,5 @@
       ],
       "caption": "post3.txt"
     }
-  ],
-  "photos": [
-    {
-      "post": "reel1",
-      "query": "price tags clothing rack",
-      "photographer": "On  Shot",
-      "url": "https://www.pexels.com/photo/jeans-in-clothing-store-display-4347654/"
-    },
-    {
-      "post": "reel2",
-      "query": "card payment terminal hand",
-      "photographer": "Tim  Samuel",
-      "url": "https://www.pexels.com/photo/crop-passenger-using-card-machine-in-taxi-car-5835274/"
-    },
-    {
-      "post": "carousel",
-      "query": "writing paperwork pen desk",
-      "photographer": "RDNE Stock project",
-      "url": "https://www.pexels.com/photo/close-up-shot-of-a-person-writing-on-a-contract-7841506/"
-    }
   ]
 }
