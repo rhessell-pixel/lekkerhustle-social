@@ -1,0 +1,147 @@
+{
+ "reel1": {
+  "photo": "price tags clothing rack",
+  "frames": [
+   {
+    "s": "Before you run a special",
+    "b": "R20 off?",
+    "h": "SELL DOUBLE",
+    "u": "An example with made-up numbers"
+   },
+   {
+    "s": "Normal price",
+    "b": "Sell at R100, costs R60",
+    "h": "R40 LEFT",
+    "u": "20 sales leave you R800"
+   },
+   {
+    "s": "The special",
+    "b": "Sell at R80, costs R60",
+    "h": "R20 LEFT",
+    "u": "Your costs did not get a discount"
+   },
+   {
+    "s": "To make the same R800",
+    "b": "Now you need",
+    "h": "40 SALES",
+    "u": "Twice the work to stand still"
+   },
+   {
+    "s": "Use your own numbers",
+    "b": "Do this sum",
+    "h": "BEFORE YOU POST",
+    "u": "Not after the rush"
+   },
+   {
+    "s": "Planning a special?",
+    "b": "Save",
+    "h": "THIS SUM"
+   }
+  ],
+  "caption": "A small discount can mean a lot more work for the same money.\n\nIn this made-up example, R20 off a R100 sale means selling twice as much. Work out what is left per sale before you announce anything.\n\nSave this for your next special.\n\n#smallbusinessSA #sidehustleSA #entrepreneurSA #lekkerhustle"
+ },
+ "reel2": {
+  "photo": "card payment terminal hand",
+  "frames": [
+   {
+    "s": "Getting a card machine?",
+    "b": "Ask this",
+    "h": "BEFORE YOU SIGN",
+    "u": "Five questions for any payment provider"
+   },
+   {
+    "s": "Question 1",
+    "b": "What does it cost",
+    "h": "TO START AND KEEP?",
+    "u": "Setup and monthly costs"
+   },
+   {
+    "s": "Question 2",
+    "b": "What comes off",
+    "h": "EACH PAYMENT?",
+    "u": "Check it for every way of paying"
+   },
+   {
+    "s": "Question 3",
+    "b": "When does the money",
+    "h": "REACH YOUR BANK?",
+    "u": "Your stock money may be waiting on it"
+   },
+   {
+    "s": "Questions 4 and 5",
+    "b": "Disputes and",
+    "h": "NOTICE PERIOD",
+    "u": "What happens, and how do you get out?"
+   },
+   {
+    "s": "Still unsure?",
+    "b": "Comment your",
+    "h": "QUESTION",
+    "u": "Get the answers in writing from the provider"
+   }
+  ],
+  "caption": "Do not pick a card machine or payment link on the sales pitch alone.\n\nAsk about costs, charges per payment, payout time, disputes and the notice period. Compare two or three providers in writing.\n\nComment your question about getting paid.\n\n#smallbusinessSA #startupSA #entrepreneurSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "writing paperwork pen desk",
+  "slides": [
+   {
+    "kind": "cover",
+    "small": "Done the work?",
+    "big": "SEND A PROPER",
+    "hl": "INVOICE",
+    "sub": "6 steps, no fancy software. Swipe."
+   },
+   {
+    "n": 1,
+    "tag": "Simple invoice",
+    "title": "Make a template",
+    "head": "Set it up once, reuse it.",
+    "body": "Use a document or spreadsheet. Put the word Invoice at the top, then your business name and contact details."
+   },
+   {
+    "n": 2,
+    "tag": "Simple invoice",
+    "title": "Number and date",
+    "head": "Never reuse a number.",
+    "body": "Use a running series such as 001, 002, 003. Add the date, the due date and your customer's details."
+   },
+   {
+    "n": 3,
+    "tag": "Simple invoice",
+    "title": "List the work",
+    "head": "Be specific.",
+    "body": "Show each item, the quantity, price and line total. \"Garden service, 4 hours, 2 July\" beats \"Services\"."
+   },
+   {
+    "n": 4,
+    "tag": "Simple invoice",
+    "title": "Show the balance",
+    "head": "No guessing.",
+    "body": "Add up the total. If a deposit was paid, subtract it so the amount still owing is clear."
+   },
+   {
+    "n": 5,
+    "tag": "Simple invoice",
+    "title": "Say how to pay",
+    "head": "Make paying easy.",
+    "body": "Add your bank details, the invoice number as the reference and your payment terms."
+   },
+   {
+    "n": 6,
+    "tag": "Simple invoice",
+    "title": "Send and record",
+    "head": "PDF, then your list.",
+    "body": "Send a PDF by email or WhatsApp. Note the number, customer, amount, date sent and date paid."
+   },
+   {
+    "kind": "cta",
+    "small": "Want the full guide?",
+    "big": "LINK",
+    "hl": "IN BIO",
+    "sub": "Free guide to making a simple invoice."
+   }
+  ],
+  "caption": "A clear invoice makes it easier for your customer to pay you.\n\nSix steps from a blank page to sent and recorded.\n\nLink in bio for the free guide.\n\n#smallbusinessSA #sidehustleSA #startupSA #entrepreneurSA #lekkerhustle"
+ }
+}
