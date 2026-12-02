@@ -1,0 +1,40 @@
+{
+ "reel1": {
+  "photo": "empty cafe tables sunlight",
+  "frames": [
+   {"s": "Quiet week?", "b": "Phone not ringing?", "h": "DO THIS FIRST", "u": "Before you panic or slash your prices"},
+   {"s": "Step 1", "b": "Look at the", "h": "CASH", "u": "What you have, what is owed, what must go out"},
+   {"s": "Step 2", "b": "Find the", "h": "REASON", "u": "Season, not found online, or no follow-ups?"},
+   {"s": "Step 3", "b": "Message three", "h": "PAST CUSTOMERS", "u": "Short and personal. Ask who needs your help"},
+   {"s": "Step 4", "b": "Make the day", "h": "SMALL", "u": "Finished actions are progress you can see"},
+   {"s": "Slow week right now?", "b": "Send this to a friend", "h": "WHO IS STARTING OUT"}
+  ],
+  "caption": "Phone not ringing? Do not panic. Do this first.\n\nLook at your cash, find the likely reason, message three past customers and keep the day small. A plan beats worry.\n\nSend this to a friend who is starting out.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ },
+ "reel2": {
+  "photo": "packing parcels boxes table",
+  "frames": [
+   {"s": "Myth", "b": "Busy means you can", "h": "HIRE HELP", "u": "Not so fast"},
+   {"s": "Busy is not the same as", "b": "Can you", "h": "AFFORD IT?", "u": "Pay is only part of the cost"},
+   {"s": "First", "b": "Track your time for", "h": "TWO WEEKS", "u": "Write down every task and how long it took"},
+   {"s": "Then sort each task", "b": "Stop. Simplify.", "h": "HAND OVER. KEEP.", "u": "You may free up hours without hiring"},
+   {"s": "Before you decide", "b": "Test a", "h": "SLOW MONTH", "u": "Will the help still pay for itself?"},
+   {"s": "Thinking of hiring?", "b": "Save", "h": "THIS CHECKLIST"}
+  ],
+  "caption": "Being busy does not always mean you can afford another person.\n\nTrack your time for two weeks, stop or simplify what you can, then test the cost in a slow month. Check the official rules before you hire anyone.\n\nSave this for when work piles up.\n\n#smallbusinessSA #entrepreneurSA #sidehustleSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "checklist notebook pen coffee",
+  "slides": [
+   {"kind": "cover", "small": "Goals that work", "big": "TRACK YOUR GOALS", "hl": "IN 30 MINUTES", "sub": "6 steps for a small business. Swipe."},
+   {"n": 1, "tag": "Weekly goals", "title": "Find your start", "head": "Know where you stand today.", "body": "Look back over four weeks: enquiries, sales, costs, money owed and hours worked. Rough figures are fine."},
+   {"n": 2, "tag": "Weekly goals", "title": "Pick three goals", "head": "No more than three.", "body": "Choose goals that fix your biggest problem right now. One is fine if you run the business next to a job."},
+   {"n": 3, "tag": "Weekly goals", "title": "Make it checkable", "head": "Add a number and a date.", "body": "\"Get more customers\" becomes \"go from 5 to 8 new enquiries a week by 31 March\"."},
+   {"n": 4, "tag": "Weekly goals", "title": "Plan the actions", "head": "Control what you can.", "body": "You cannot force a sale, but you can send the follow-up. Put two or three actions in your calendar."},
+   {"n": 5, "tag": "Weekly goals", "title": "One-page scorecard", "head": "One row per number.", "body": "Add a column for each week and a notes column for load shedding, illness or a public holiday."},
+   {"n": 6, "tag": "Weekly goals", "title": "Weekly review", "head": "Thirty minutes, then stop.", "body": "Fill in the numbers, note one thing that worked and one that got in the way, then plan next week."},
+   {"kind": "cta", "small": "Want the full guide?", "big": "LINK", "hl": "IN BIO", "sub": "Free guide to setting goals and tracking them weekly."}
+  ],
+  "caption": "A goal like \"grow the business\" gives you nothing to do on Tuesday morning.\n\nSix steps to goals you can check, with weekly actions and a 30-minute review.\n\nLink in bio for the free guide.\n\n#smallbusinessSA #startupSA #entrepreneurSA #sidehustleSA #lekkerhustle"
+ }
+}
