@@ -37,5 +37,25 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "empty cafe tables sunlight",
+      "photographer": "Jan van der Wolf",
+      "url": "https://www.pexels.com/photo/restaurant-tables-in-sunlight-14945332/"
+    },
+    {
+      "post": "reel2",
+      "query": "packing parcels boxes table",
+      "photographer": "Nataliya Vaitkevich",
+      "url": "https://www.pexels.com/photo/woman-in-blue-tank-top-holding-brown-cardboard-box-8939788/"
+    },
+    {
+      "post": "carousel",
+      "query": "checklist notebook pen coffee",
+      "photographer": "freestocks.org",
+      "url": "https://www.pexels.com/photo/orange-and-green-pen-on-graphing-notepad-131979/"
+    }
   ]
 }
