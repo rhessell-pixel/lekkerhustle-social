@@ -40,22 +40,10 @@
   ],
   "photos": [
     {
-      "post": "reel1",
-      "query": "barber mirror happy client",
-      "photographer": "RDNE Stock project",
-      "url": "https://www.pexels.com/photo/a-barber-trimming-a-man-s-beard-7697285/"
-    },
-    {
-      "post": "reel2",
-      "query": "laptop phone desk coffee",
-      "photographer": "Abhilash Sahoo",
-      "url": "https://www.pexels.com/photo/photo-of-laptop-beside-notebook-3890376/"
-    },
-    {
       "post": "carousel",
-      "query": "street shopfronts people walking",
-      "photographer": "| helloiamtugce |",
-      "url": "https://www.pexels.com/photo/exhibition-of-a-vintage-shop-17303292/"
+      "query": "hand holding phone outdoors",
+      "photographer": "Alexey Demidov",
+      "url": "https://www.pexels.com/photo/person-holding-a-mobile-phone-11633570/"
     }
   ]
 }
