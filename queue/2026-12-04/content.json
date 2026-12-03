@@ -1,0 +1,40 @@
+{
+ "reel1": {
+  "photo": "barber mirror happy client",
+  "frames": [
+   {"s": "Happy customer?", "b": "Ask before", "h": "THEY LEAVE", "u": "That Google review will not write itself"},
+   {"s": "When to ask", "b": "Right after a", "h": "GOOD RESULT", "u": "While the job is still fresh in their mind"},
+   {"s": "Make it easy", "b": "Send your", "h": "REVIEW LINK", "u": "On WhatsApp, so they do not have to search"},
+   {"s": "What to say", "b": "Ask for a short,", "h": "HONEST REVIEW", "u": "No discounts or gifts in exchange. Google does not allow it"},
+   {"s": "No reply yet?", "b": "One gentle reminder", "h": "THEN STOP", "u": "Wait a few days first"},
+   {"s": "Finished a job today?", "b": "Save this for", "h": "YOUR NEXT ASK"}
+  ],
+  "caption": "Happy customer? Ask for the review before the moment passes.\n\nAsk right after a good result, send the link and keep it honest. Ask every customer, not only the ones you expect praise from.\n\nSave this for your next finished job.\n\n#smallbusinessSA #entrepreneurSA #sidehustleSA #lekkerhustle"
+ },
+ "reel2": {
+  "photo": "laptop phone desk coffee",
+  "frames": [
+   {"s": "Myth", "b": "A social page is", "h": "ALL YOU NEED", "u": "Sometimes. Not always"},
+   {"s": "To be fair", "b": "Social is great for", "h": "STAYING VISIBLE", "u": "Show your work and chat to customers"},
+   {"s": "The catch", "b": "Posts disappear", "h": "DOWN THE FEED", "u": "And your prices and hours can be hard to find"},
+   {"s": "A website is", "b": "A searchable home", "h": "YOU CONTROL", "u": "What you do, where, and how to contact you"},
+   {"s": "Just testing an idea?", "b": "It is okay to", "h": "WAIT A LITTLE", "u": "Start simple when you are ready"},
+   {"s": "Not sure you need one?", "b": "Comment", "h": "YOUR QUESTION"}
+  ],
+  "caption": "Myth: a social media page is all any business needs.\n\nSocial is great for staying visible. A simple website gives people a searchable place with your services, area and contact details.\n\nComment your question below.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "street shopfronts people walking",
+  "slides": [
+   {"kind": "cover", "small": "Local search basics", "big": "CAN PEOPLE NEARBY", "hl": "FIND YOU?", "sub": "6 steps to help them. Swipe."},
+   {"n": 1, "tag": "Getting found", "title": "Claim your profile", "head": "Start with Google Business Profile.", "body": "It is free. Add your category, services, hours, phone, area and photos, then verify it."},
+   {"n": 2, "tag": "Getting found", "title": "Match your details", "head": "Same name, number and area.", "body": "Use them the same way on Google, social pages, WhatsApp Business and invoices."},
+   {"n": 3, "tag": "Getting found", "title": "Say what and where", "head": "Use plain words.", "body": "\"Geyser repairs in Claremont\" tells people far more than \"quality solutions\"."},
+   {"n": 4, "tag": "Getting found", "title": "Ask for reviews", "head": "Genuine ones only.", "body": "Ask every customer, and reply to each review politely."},
+   {"n": 5, "tag": "Getting found", "title": "Check it on a phone", "head": "Look at it like a customer.", "body": "If you have a website, make sure it is easy to read and your phone number can be tapped to call."},
+   {"n": 6, "tag": "Getting found", "title": "Keep it fresh", "head": "Fifteen minutes a week.", "body": "Reply to reviews, add a real photo and check your enquiries. Nobody can promise you the number one spot."},
+   {"kind": "cta", "small": "Want the full guide?", "big": "LINK", "hl": "IN BIO", "sub": "Free guide to local search basics."}
+  ],
+  "caption": "Someone near you may be searching for what you sell. Can they find you?\n\nSix local search basics you can start this weekend, no technical skills needed.\n\nLink in bio for the free guide.\n\n#smallbusinessSA #startupSA #sidehustleSA #lekkerhustle"
+ }
+}
