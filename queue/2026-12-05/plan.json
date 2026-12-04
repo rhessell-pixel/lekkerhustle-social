@@ -37,5 +37,25 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "tutor desk textbooks notebook",
+      "photographer": "Polina Tankilevitch",
+      "url": "https://www.pexels.com/photo/person-writing-notes-on-her-notebook-6929185/"
+    },
+    {
+      "post": "reel2",
+      "query": "laptop phone planner evening",
+      "photographer": "Arina Krasnikova",
+      "url": "https://www.pexels.com/photo/photo-of-eyeglasses-near-a-black-pen-5710681/"
+    },
+    {
+      "post": "carousel",
+      "query": "outdoor market stall jars",
+      "photographer": "Shahid Jamali",
+      "url": "https://www.pexels.com/photo/spice-market-stall-with-colorful-display-40032679/"
+    }
   ]
 }
