@@ -1,0 +1,146 @@
+{
+ "reel1": {
+  "photo": "tutor desk textbooks notebook",
+  "frames": [
+   {
+    "s": "Good at a school subject?",
+    "b": "Someone may",
+    "h": "PAY FOR THAT",
+    "u": "Tutoring can be a simple side hustle"
+   },
+   {
+    "s": "Keep it narrow",
+    "b": "Pick one subject",
+    "h": "AND ONE LEVEL",
+    "u": "Better to be excellent at one than average at all"
+   },
+   {
+    "s": "Price it properly",
+    "b": "Count your",
+    "h": "PREP TIME",
+    "u": "Plus travel and any venue costs"
+   },
+   {
+    "s": "First learners",
+    "b": "Start with",
+    "h": "WHO KNOWS YOU",
+    "u": "Tell friends, family and neighbours"
+   },
+   {
+    "s": "Before lesson one",
+    "b": "Agree the rules",
+    "h": "IN WRITING",
+    "u": "Price, times and cancellations. Never promise marks"
+   },
+   {
+    "s": "Know someone clever?",
+    "b": "Send this",
+    "h": "TO THEM"
+   }
+  ],
+  "caption": "Good at a school subject? Someone may pay you for that.\n\nPick one subject and one level, price your prep time and agree the rules with parents upfront.\n\nSend this to a friend who is starting out.\n\n#sidehustleSA #smallbusinessSA #startupSA #lekkerhustle"
+ },
+ "reel2": {
+  "photo": "laptop phone planner evening",
+  "frames": [
+   {
+    "s": "Managing social pages?",
+    "b": "Never promise",
+    "h": "GOING VIRAL",
+    "u": "You cannot control that"
+   },
+   {
+    "s": "Promise this instead",
+    "b": "Agreed posts on",
+    "h": "AGREED DAYS",
+    "u": "Approved by the client before they go out"
+   },
+   {
+    "s": "Set limits",
+    "b": "No unlimited",
+    "h": "CHANGES",
+    "u": "Say how many rounds are included"
+   },
+   {
+    "s": "Protect everyone",
+    "b": "The client keeps",
+    "h": "THE MAIN LOGIN",
+    "u": "Their pages and accounts stay theirs"
+   },
+   {
+    "s": "Check your hours",
+    "b": "Only take what",
+    "h": "YOU CAN DELIVER",
+    "u": "Especially around a job or studies"
+   },
+   {
+    "s": "Thinking of offering this?",
+    "b": "Comment",
+    "h": "YOUR QUESTION"
+   }
+  ],
+  "caption": "Side hustle mistake: promising a client you will make them go viral.\n\nPromise the work you control, put limits in writing and let the client keep their own logins.\n\nComment your question below.\n\n#sidehustleSA #entrepreneurSA #smallbusinessSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "outdoor market stall jars",
+  "slides": [
+   {
+    "kind": "cover",
+    "small": "Saturday side hustle",
+    "big": "MAKE YOUR STALL",
+    "hl": "PAY YOU",
+    "sub": "6 steps for market day. Swipe."
+   },
+   {
+    "n": 1,
+    "tag": "Side hustle",
+    "title": "Pick the right event",
+    "head": "Go where your buyers are.",
+    "body": "Ask the organiser how busy it gets, what the spot costs and how many sell what you sell."
+   },
+   {
+    "n": 2,
+    "tag": "Side hustle",
+    "title": "Check the rules",
+    "head": "Do not guess on permits.",
+    "body": "Ask your municipality and the organiser what you need. Selling food can bring extra health rules."
+   },
+   {
+    "n": 3,
+    "tag": "Side hustle",
+    "title": "Keep the range small",
+    "head": "Five to ten items is plenty.",
+    "body": "Choose one hero product people will remember and add a few easy extras around it."
+   },
+   {
+    "n": 4,
+    "tag": "Side hustle",
+    "title": "Price for the whole day",
+    "head": "Count more than the product.",
+    "body": "Include your time, the stall fee and transport. Work out how many sales you need to cover the day."
+   },
+   {
+    "n": 5,
+    "tag": "Side hustle",
+    "title": "Pack a stall kit",
+    "head": "Small things get forgotten.",
+    "body": "Table, price signs, small change, a way to take payments, a charged phone, bags and water."
+   },
+   {
+    "n": 6,
+    "tag": "Side hustle",
+    "title": "Count the day",
+    "head": "Write it down before you forget.",
+    "body": "Total sales, money spent, what sold out, what did not move and how many asked to order later."
+   },
+   {
+    "kind": "cta",
+    "small": "Got a market coming up?",
+    "big": "SAVE",
+    "hl": "THIS",
+    "sub": "Use it as your market day checklist."
+   }
+  ],
+  "caption": "A full day at your stall, and did it actually pay you?\n\nSix steps to choose, price and measure a market day, so you only repeat the ones worth it.\n\nSave this for your next market.\n\n#sidehustleSA #smallbusinessSA #entrepreneurSA #lekkerhustle"
+ }
+}
