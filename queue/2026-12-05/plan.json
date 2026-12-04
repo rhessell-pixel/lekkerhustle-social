@@ -37,5 +37,13 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "handwritten maths notes calculator",
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/person-holding-orange-and-white-iphone-case-5184961/"
+    }
   ]
 }
