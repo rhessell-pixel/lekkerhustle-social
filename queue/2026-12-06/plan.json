@@ -37,5 +37,25 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "wall clock coffee diary",
+      "photographer": "Pixabay",
+      "url": "https://www.pexels.com/photo/brown-eyeglasses-on-white-notebook-433134/"
+    },
+    {
+      "post": "reel2",
+      "query": "hands holding phone chat",
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/person-holding-smartphones-6214965/"
+    },
+    {
+      "post": "carousel",
+      "query": "two people talking cafe table",
+      "photographer": "Vitaly Gariev",
+      "url": "https://www.pexels.com/photo/two-women-enjoying-coffee-at-outdoor-cafe-36765284/"
+    }
   ]
 }
