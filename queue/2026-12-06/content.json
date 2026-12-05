@@ -1,0 +1,26 @@
+{
+ "reel1": {"photo": "wall clock coffee diary", "frames": [
+  {"s":"Sunday question","b":"Where did your","h":"WEEK GO?","u":"Busy all week and not sure on what?"},
+  {"s":"Try this","b":"Write it down in","h":"HALF HOURS","u":"Just for one week"},
+  {"s":"Then group it","b":"Paid work, admin,","h":"INTERRUPTIONS","u":"Plus finding customers, learning, travel and rest"},
+  {"s":"Look closely","b":"How much time went to","h":"FINDING CUSTOMERS?","u":"Give it a fixed slot every day"},
+  {"s":"Your turn","b":"What eats","h":"YOUR TIME?","u":"Tell us in the comments"}],
+  "caption":"Busy all week and not sure where it went?\n\nTrack one week in half-hour chunks, then group it. The answer may surprise you.\n\nComment the one thing that eats most of your time.\n\n#smallbusinessSA #entrepreneurSA #sidehustleSA #lekkerhustle"},
+ "reel2": {"photo": "hands holding phone chat", "frames": [
+  {"s":"Customer list mistake","b":"Your customers","h":"IN ONE GROUP?","u":"Pause before you press create"},
+  {"s":"The problem","b":"Members may see","h":"EACH OTHER'S NUMBERS","u":"Your customers did not ask for that"},
+  {"s":"Also","b":"Having a number is not","h":"PERMISSION","u":"Do not add people to a new list just because you can"},
+  {"s":"Do this instead","b":"Ask first and make","h":"STOPPING EASY","u":"Note who said yes and when"},
+  {"s":"Know a group admin?","b":"Send this","h":"TO THEM"}],
+  "caption":"Adding all your customers to one group? Pause first.\n\nGroup members may see each other's numbers. Ask before adding anyone to a list and make it easy to stop.\n\nSend this to a friend who is starting out.\n\n#smallbusinessSA #startupSA #entrepreneurSA #lekkerhustle"},
+ "carousel": {"photo": "two people talking cafe table", "slides": [
+  {"kind":"cover","small":"Unhappy customer?","big":"HANDLE THE","hl":"COMPLAINT","sub":"6 calm steps. Swipe."},
+  {"n":1,"tag":"Complaints","title":"Listen first","head":"Let them finish.","body":"Take notes and slow down. Do not argue or defend yourself yet."},
+  {"n":2,"tag":"Complaints","title":"Acknowledge it","head":"Say sorry for their experience.","body":"If the mistake was yours, say so plainly and explain what you will do."},
+  {"n":3,"tag":"Complaints","title":"Get the facts","head":"Check before you decide.","body":"Ask for photos or details, then look at your quote, agreement and messages."},
+  {"n":4,"tag":"Complaints","title":"Offer a fair fix","head":"One solution, with a date.","body":"Say clearly what you can do and what you cannot. Remember that customers have consumer rights."},
+  {"n":5,"tag":"Complaints","title":"Follow up","head":"Check that it is sorted.","body":"A short message asking if everything is working well now shows you care."},
+  {"n":6,"tag":"Complaints","title":"Learn from it","head":"Fix the cause.","body":"Note what happened and what you will change, like a clearer quote or a checklist."},
+  {"kind":"cta","small":"For the next tricky one","big":"SAVE","hl":"THIS","sub":"Read it before you reply."}],
+  "caption":"A complaint just landed. What you do next matters.\n\nSix calm steps: listen, acknowledge, check the facts, fix, follow up and learn.\n\nSave this for the next tricky one.\n\n#smallbusinessSA #entrepreneurSA #sidehustleSA #lekkerhustle"}
+}
