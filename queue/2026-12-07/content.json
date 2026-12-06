@@ -1,0 +1,146 @@
+{
+ "reel1": {
+  "photo": "woman answering phone call desk",
+  "frames": [
+   {
+    "s": "Picking a business name?",
+    "b": "Pass the",
+    "h": "PHONE TEST",
+    "u": "Before you print anything"
+   },
+   {
+    "s": "Test 1",
+    "b": "Say it out loud twice,",
+    "h": "AS IF ANSWERING",
+    "u": "If you stumble, customers will too"
+   },
+   {
+    "s": "Test 2",
+    "b": "Can someone spell it",
+    "h": "FROM HEARING IT?",
+    "u": "Easy to say, easy to type"
+   },
+   {
+    "s": "Test 3",
+    "b": "Search the name",
+    "h": "PLUS YOUR TOWN",
+    "u": "See who already uses something close"
+   },
+   {
+    "s": "Test 4",
+    "b": "Is the social handle",
+    "h": "FREE?",
+    "u": "And a web address that is not awkward"
+   },
+   {
+    "s": "Your turn",
+    "b": "Comment your",
+    "h": "BUSINESS NAME"
+   }
+  ],
+  "caption": "Picking a business name? Pass the phone test first.\n\nSay it out loud as if answering a call, check it is easy to spell, then search it with your town to see who else uses it.\n\nComment your business name and we will say it out loud.\n\n#smallbusinessSA #startupSA #entrepreneurSA #lekkerhustle"
+ },
+ "reel2": {
+  "photo": "thoughtful woman notebook window",
+  "frames": [
+   {
+    "s": "Monday myth",
+    "b": "You must register a company",
+    "h": "BEFORE YOUR FIRST SALE",
+    "u": "Not so fast"
+   },
+   {
+    "s": "The truth",
+    "b": "Many people start by",
+    "h": "TRADING IN THEIR OWN NAME",
+    "u": "Simple and cheap while you test"
+   },
+   {
+    "s": "Still true",
+    "b": "You still have",
+    "h": "TAX DUTIES",
+    "u": "Check the rules on sars.gov.za"
+   },
+   {
+    "s": "A company makes sense when",
+    "b": "There are partners or",
+    "h": "BIG CONTRACTS",
+    "u": "Registration is online with CIPC"
+   },
+   {
+    "s": "Before you decide",
+    "b": "Ask an",
+    "h": "ACCOUNTANT",
+    "u": "A first chat often costs little"
+   },
+   {
+    "s": "Know a starter?",
+    "b": "Send this to a friend",
+    "h": "WHO IS STARTING OUT"
+   }
+  ],
+  "caption": "Myth: you must register a company before your first sale.\n\nMany people start in their own name, learn what the business really is, then register a company when there is a reason. Tax duties still apply, so check sars.gov.za and ask an accountant what fits you.\n\nSend this to a friend who is starting out.\n\n#smallbusinessSA #entrepreneurSA #startupSA #sidehustleSA"
+ },
+ "carousel": {
+  "photo": "calendar planner marker desk",
+  "slides": [
+   {
+    "kind": "cover",
+    "small": "Starting a business",
+    "big": "START RIGHT",
+    "hl": "IN 6 STEPS",
+    "sub": "The order that saves money. Swipe."
+   },
+   {
+    "n": 1,
+    "tag": "Starting out",
+    "title": "Test it first",
+    "head": "Find a paying customer before you spend.",
+    "body": "Offer one thing, once, to a real person. Ask for a small deposit. A compliment is not a sale."
+   },
+   {
+    "n": 2,
+    "tag": "Starting out",
+    "title": "One clear line",
+    "head": "Say who you help, with what, and where.",
+    "body": "\"I clean rental flats between tenants in Pretoria East\" beats \"I do cleaning\"."
+   },
+   {
+    "n": 3,
+    "tag": "Starting out",
+    "title": "Do the maths",
+    "head": "Know what one sale costs and earns.",
+    "body": "Price, minus your costs, shows what is left for you. Then see how many sales you need a month."
+   },
+   {
+    "n": 4,
+    "tag": "Starting out",
+    "title": "Pick a name",
+    "head": "Easy to say, easy to spell.",
+    "body": "Search it with your town and check the social handle is free."
+   },
+   {
+    "n": 5,
+    "tag": "Starting out",
+    "title": "Choose your set-up",
+    "head": "Your own name is fine to start.",
+    "body": "A company can come later. Ask an accountant, and check sars.gov.za and cipc.co.za."
+   },
+   {
+    "n": 6,
+    "tag": "Starting out",
+    "title": "Separate the money",
+    "head": "Give the business its own bank account.",
+    "body": "Pay yourself a fixed amount on a fixed day, so you can see if it really makes money."
+   },
+   {
+    "kind": "cta",
+    "small": "Starting soon?",
+    "big": "SAVE",
+    "hl": "THIS POST",
+    "sub": "Come back to it when you are ready."
+   }
+  ],
+  "caption": "Starting a business does not need a big budget. It needs the right order.\n\nSix steps from idea to first paying customer: test, one clear line, the maths, a name, your set-up and a separate bank account.\n\nSave this for when you are ready to start.\n\n#smallbusinessSA #startupSA #entrepreneurSA #lekkerhustle"
+ }
+}
