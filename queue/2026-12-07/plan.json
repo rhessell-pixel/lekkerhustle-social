@@ -37,5 +37,25 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "woman answering phone call desk",
+      "photographer": "Andrea Piacquadio",
+      "url": "https://www.pexels.com/photo/woman-talking-on-the-phone-3791256/"
+    },
+    {
+      "post": "reel2",
+      "query": "thoughtful woman notebook window",
+      "photographer": "PNW Production",
+      "url": "https://www.pexels.com/photo/a-woman-sitting-on-the-window-sill-writing-on-a-paper-8997899/"
+    },
+    {
+      "post": "carousel",
+      "query": "calendar planner marker desk",
+      "photographer": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/person-writing-on-paper-calendar-6170652/"
+    }
   ]
 }
