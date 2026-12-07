@@ -37,5 +37,25 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "community noticeboard flyers",
+      "photographer": "Pham Huynh  Tuan Vy",
+      "url": "https://www.pexels.com/photo/urban-notice-board-and-fire-hose-on-red-wall-29799335/"
+    },
+    {
+      "post": "reel2",
+      "query": "crowd of people town square",
+      "photographer": "Efrem  Efre",
+      "url": "https://www.pexels.com/photo/old-town-in-bruges-in-black-and-white-17481564/"
+    },
+    {
+      "post": "carousel",
+      "query": "stamp card coffee shop counter",
+      "photographer": "Tom Tillhub",
+      "url": "https://www.pexels.com/photo/woman-using-card-to-pay-for-products-6925795/"
+    }
   ]
 }
