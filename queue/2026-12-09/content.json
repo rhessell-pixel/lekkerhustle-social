@@ -1,0 +1,145 @@
+{
+ "reel1": {
+  "photo": "blank price tags string",
+  "frames": [
+   {
+    "s": "Money check",
+    "b": "Added 50%? You do not",
+    "h": "KEEP 50%",
+    "u": "Markup and margin are not the same"
+   },
+   {
+    "s": "Made-up example",
+    "b": "It costs you R100. Add 50%",
+    "h": "SELL AT R150"
+   },
+   {
+    "s": "What is left",
+    "b": "R50 out of R150 is",
+    "h": "ABOUT A THIRD",
+    "u": "That is your gross margin"
+   },
+   {
+    "s": "And that third",
+    "b": "Still has to cover",
+    "h": "YOUR MONTHLY COSTS",
+    "u": "Phone, data, tools and your own pay"
+   },
+   {
+    "s": "Want a 40% margin?",
+    "b": "R100 cost divided by 0.6",
+    "h": "ABOUT R167",
+    "u": "Not R140"
+   },
+   {
+    "s": "Save this",
+    "b": "Check your margin",
+    "h": "BEFORE YOU PRICE"
+   }
+  ],
+  "caption": "Added 50% to your cost? You are not keeping 50%.\n\nIn a made-up example, something costs R100 and sells for R150. The R50 left is only about a third of the price, and it still has bills to cover.\n\nSave this for your next price check.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ },
+ "reel2": {
+  "photo": "man phone call laptop",
+  "frames": [
+   {
+    "s": "Supplier email",
+    "b": "\"Our bank details",
+    "h": "HAVE CHANGED\"",
+    "u": "Do not pay yet"
+   },
+   {
+    "s": "The mistake",
+    "b": "Replying to that email",
+    "h": "TO CHECK IT",
+    "u": "A scammer may be the one answering"
+   },
+   {
+    "s": "Do this",
+    "b": "Phone a number you",
+    "h": "ALREADY HAD",
+    "u": "Not one in the new message"
+   },
+   {
+    "s": "Being rushed?",
+    "b": "Pay today, keep it quiet?",
+    "h": "STOP AND CHECK",
+    "u": "Pressure and secrecy are warning signs"
+   },
+   {
+    "s": "Never share",
+    "b": "Your PIN, password or",
+    "h": "ONE-TIME CODE",
+    "u": "Even with someone who says they are support"
+   },
+   {
+    "s": "Pass it on",
+    "b": "Send this to whoever",
+    "h": "PAYS YOUR BILLS"
+   }
+  ],
+  "caption": "\"Our bank details have changed.\" Do not pay yet.\n\nPhone the supplier on a number you already had, not one in the new message. A few minutes of checking can save the whole payment.\n\nSend this to a friend who is starting out.\n\n#smallbusinessSA #sidehustleSA #entrepreneurSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "wrapped gift boxes table",
+  "slides": [
+   {
+    "kind": "cover",
+    "small": "December rush",
+    "big": "BUSY NOW, BROKE",
+    "hl": "IN JANUARY?",
+    "sub": "6 steps to protect your cash. Swipe."
+   },
+   {
+    "n": 1,
+    "tag": "December rush",
+    "title": "Count your capacity",
+    "head": "How many orders can you do well?",
+    "body": "Count preparation, travel, messages and rest too. When you are full, say so and start a waiting list."
+   },
+   {
+    "n": 2,
+    "tag": "December rush",
+    "title": "Set a last order date",
+    "head": "Tell customers the cut-off.",
+    "body": "Publish your last order date, collection times, delivery areas and closing days."
+   },
+   {
+    "n": 3,
+    "tag": "December rush",
+    "title": "Trim your offer",
+    "head": "A shorter list is quicker to deliver.",
+    "body": "Keep what is popular, profitable and reliable. Do not discount when demand is already high."
+   },
+   {
+    "n": 4,
+    "tag": "December rush",
+    "title": "Take deposits",
+    "head": "Custom order? Money upfront.",
+    "body": "State in writing when it is refundable, and respect your customer's legal rights."
+   },
+   {
+    "n": 5,
+    "tag": "December rush",
+    "title": "Check it landed",
+    "head": "A screenshot is not payment.",
+    "body": "Hand over goods only once the money shows in your own account."
+   },
+   {
+    "n": 6,
+    "tag": "December rush",
+    "title": "Do not spend it all",
+    "head": "December money has other jobs.",
+    "body": "Keep aside what you need for bills, tax and the quiet weeks afterwards."
+   },
+   {
+    "kind": "cta",
+    "small": "Want the full guide?",
+    "big": "LINK",
+    "hl": "IN BIO",
+    "sub": "Free guide on preparing for a busy season."
+   }
+  ],
+  "caption": "A busy December can still leave you short in January.\n\nKnow how much you can deliver, set a last order date, take deposits and keep money aside for the quiet weeks.\n\nLink in bio for the free guide.\n\n#smallbusinessSA #startupSA #sidehustleSA #lekkerhustle"
+ }
+}
