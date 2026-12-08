@@ -37,5 +37,25 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "blank price tags string",
+      "photographer": "Miguel \u00c1. Padri\u00f1\u00e1n",
+      "url": "https://www.pexels.com/photo/white-product-label-1111319/"
+    },
+    {
+      "post": "reel2",
+      "query": "man phone call laptop",
+      "photographer": "Arina Krasnikova",
+      "url": "https://www.pexels.com/photo/man-sitting-on-bed-and-working-5712035/"
+    },
+    {
+      "post": "carousel",
+      "query": "wrapped gift boxes table",
+      "photographer": "George Dolgikh",
+      "url": "https://www.pexels.com/photo/assorted-gift-boxes-on-wooden-surface-1303096/"
+    }
   ]
 }
