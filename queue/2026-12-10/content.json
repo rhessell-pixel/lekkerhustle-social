@@ -1,0 +1,40 @@
+{
+ "reel1": {
+  "photo": "empty shop counter morning light",
+  "frames": [
+   {"s": "Thursday myth", "b": "A quiet week means", "h": "YOU ARE FAILING", "u": "Not so fast"},
+   {"s": "The truth", "b": "Slow weeks have", "h": "MANY CAUSES", "u": "Some have nothing to do with your work"},
+   {"s": "Check 1", "b": "Is it the season", "h": "OR THE TIME OF MONTH?", "u": "Look at the same period before"},
+   {"s": "Check 2", "b": "Search your own service", "h": "PLUS YOUR AREA", "u": "Can people actually find you?"},
+   {"s": "Check 3", "b": "Did enquiries come in", "h": "AND NOT BOOK?", "u": "Reply sooner and follow up"},
+   {"s": "Your turn", "b": "Send this to a friend", "h": "WHO IS HAVING A SLOW WEEK"}
+  ],
+  "caption": "A quiet week does not mean you are failing.\n\nCheck the season, check whether people can find you, and check whether enquiries are slipping away. Change one thing at a time so you can tell what helped.\n\nSend this to a friend who is having a slow week.\n\n#smallbusinessSA #entrepreneurSA #sidehustleSA #startupSA"
+ },
+ "reel2": {
+  "photo": "tick checklist notebook pen desk",
+  "frames": [
+   {"s": "No sales today?", "b": "Do these", "h": "FOUR THINGS ANYWAY", "u": "Progress you can tick off"},
+   {"s": "One", "b": "One money task", "h": "INVOICE OR REMINDER", "u": "Chase what you are owed"},
+   {"s": "Two", "b": "Three personal messages", "h": "TO PAST CUSTOMERS", "u": "Short, friendly, no pressure"},
+   {"s": "Three", "b": "Post one photo", "h": "OF REAL WORK", "u": "Not a stock picture"},
+   {"s": "Four", "b": "Fix one small thing,", "h": "THEN STOP", "u": "Set a finishing time"},
+   {"s": "Your turn", "b": "Save this for the", "h": "NEXT QUIET DAY"}
+  ],
+  "caption": "No sales today? Do four small things anyway.\n\nOne money task, three messages to past customers, one photo of real work, and one small fix. Then stop for the day. Finished actions are progress you can see.\n\nSave this for the next quiet day.\n\n#smallbusinessSA #entrepreneurSA #sidehustleSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "small business owner painting shop sign",
+  "slides": [
+   {"kind": "cover", "small": "Brand is not just a logo", "big": "BUILD A BRAND IN", "hl": "6 SIMPLE STEPS", "sub": "No big budget needed"},
+   {"n": 1, "tag": "Brand", "title": "YOUR PROMISE", "head": "Finish: customers choose us because we ___.", "body": "Pick one or two things you can deliver every time, like speed or honest pricing."},
+   {"n": 2, "tag": "Brand", "title": "YOUR CUSTOMER", "head": "Picture one typical customer.", "body": "What do they need, where do they live and how do they find you? You cannot be everything to everyone."},
+   {"n": 3, "tag": "Brand", "title": "YOUR LOOK", "head": "Keep it simple and the same everywhere.", "body": "A clean name, two or three colours, one or two fonts. Real photos of your work beat stock images."},
+   {"n": 4, "tag": "Brand", "title": "YOUR VOICE", "head": "Write the way you talk to a good customer.", "body": "Pick three words for your tone, like friendly, direct, practical, and use them in every message."},
+   {"n": 5, "tag": "Brand", "title": "EVERY PLACE", "head": "Same name and details wherever people meet you.", "body": "WhatsApp, Google, quotes, invoices, social media and your website should all match."},
+   {"n": 6, "tag": "Brand", "title": "DELIVER IT", "head": "Keep the promise, every time.", "body": "Reply fast, arrive on time, give a written quote. These habits build a reputation faster than any design."},
+   {"kind": "cta", "small": "Save this", "big": "FREE GUIDES AT", "hl": "LEKKERHUSTLE.CO.ZA", "sub": "Free to build, R129 a month to publish"}
+  ],
+  "caption": "A brand is not just a logo. It is what people expect and remember about you.\n\nSix steps: your promise, your customer, your look, your voice, every place you show up, and keeping the promise. No big budget needed.\n\nSave this for when you next update your business.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ }
+}
