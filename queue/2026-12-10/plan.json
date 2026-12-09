@@ -37,5 +37,25 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "empty shop counter morning light",
+      "photographer": "Rachel Claire",
+      "url": "https://www.pexels.com/photo/black-cup-with-coffee-on-a-cafe-table-and-counter-in-background-5864250/"
+    },
+    {
+      "post": "reel2",
+      "query": "tick checklist notebook pen desk",
+      "photographer": "Pixabay",
+      "url": "https://www.pexels.com/photo/person-marking-check-on-opened-book-416322/"
+    },
+    {
+      "post": "carousel",
+      "query": "small business owner painting shop sign",
+      "photographer": "Vitaly Gariev",
+      "url": "https://www.pexels.com/photo/cafe-owner-holding-we-re-open-sign-indoors-39910848/"
+    }
   ]
 }
