@@ -40,21 +40,15 @@
   "photos": [
     {
       "post": "reel1",
-      "query": "woman smiling portrait workshop",
-      "photographer": "Daiji Umemoto",
-      "url": "https://www.pexels.com/photo/portrait-of-a-woman-in-a-knitting-workshop-41104050/"
-    },
-    {
-      "post": "reel2",
-      "query": "frustrated man laptop desk night",
-      "photographer": "Yan Krukau",
-      "url": "https://www.pexels.com/photo/man-in-gray-suit-sitting-on-black-chair-covering-his-face-7793987/"
+      "query": "potter ceramics studio hands",
+      "photographer": "S\u00f3c N\u0103ng \u0110\u1ed9ng",
+      "url": "https://www.pexels.com/photo/close-up-of-hands-crafting-pottery-on-spinning-wheel-31875677/"
     },
     {
       "post": "carousel",
-      "query": "smartphone showing five stars rating",
-      "photographer": "Alexey Demidov",
-      "url": "https://www.pexels.com/photo/kazakh-language-learning-app-on-smartphone-32396969/"
+      "query": "hand holding phone cafe counter",
+      "photographer": "iMin Technology",
+      "url": "https://www.pexels.com/photo/person-scanning-a-smartphone-12935080/"
     }
   ]
 }
