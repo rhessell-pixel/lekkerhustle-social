@@ -1,0 +1,39 @@
+{
+ "reel1": {
+  "photo": "woman smiling portrait workshop",
+  "frames": [
+   {"s": "Friday: get found", "b": "Customers check WHO YOU ARE", "h": "BEFORE THEY PAY", "u": "Your About page does that job"},
+   {"s": "Start here", "b": "Say what you do,", "h": "WHERE AND FOR WHOM", "u": "In the first two sentences"},
+   {"s": "Then", "b": "Add a real photo", "h": "AND YOUR NAME", "u": "People trust people, not logos"},
+   {"s": "Keep it honest", "b": "No awards or numbers", "h": "YOU CANNOT BACK UP", "u": "Modest and true beats impressive and doubtful"},
+   {"s": "Finish well", "b": "End with ONE next step", "h": "A WHATSAPP OR PHONE NUMBER"},
+   {"s": "Your turn", "b": "Send this to a friend", "h": "WHO IS STARTING OUT"}
+  ],
+  "caption": "Customers check who you are before they pay you.\n\nYour About page should say what you do, where, and for whom, show a real photo and your name, and end with one clear next step. Keep it honest and short.\n\nSend this to a friend who is starting out.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ },
+ "reel2": {
+  "photo": "frustrated man laptop desk night",
+  "frames": [
+   {"s": "Quick fix for reviews?", "b": "Never BUY OR FAKE", "h": "YOUR GOOGLE REVIEWS", "u": "It can cost you more than it earns"},
+   {"s": "Do not", "b": "Pay a service", "h": "TO POST THEM", "u": "Google can remove those reviews"},
+   {"s": "Do not", "b": "Write them yourself", "h": "OR ASK NON-CUSTOMERS", "u": "Only real customers should review you"},
+   {"s": "Do not", "b": "Offer a discount", "h": "FOR A REVIEW", "u": "Google does not allow it"},
+   {"s": "Do this instead", "b": "Ask every customer,", "h": "SAME DAY, WITH THE LINK", "u": "In person first, then WhatsApp"},
+   {"s": "Your turn", "b": "Comment your question", "h": "ABOUT GOOGLE REVIEWS"}
+  ],
+  "caption": "Fake reviews are a shortcut that can cost you your trust.\n\nDo not buy them, do not write your own, and do not offer discounts for them. Ask every real customer, right after a good job, and send them the link.\n\nComment your question about Google reviews.\n\n#smallbusinessSA #entrepreneurSA #sidehustleSA #startupSA"
+ },
+ "carousel": {
+  "photo": "smartphone showing five stars rating",
+  "slides": [
+   {"kind": "cover", "small": "A simple weekly habit", "big": "GET MORE GOOGLE REVIEWS IN", "hl": "5 EASY STEPS", "sub": "Honest asking, no tricks"},
+   {"n": 1, "tag": "Reviews", "title": "SAVE YOUR LINK", "head": "Set up your Google Business Profile first.", "body": "Once it is verified, Google lets you share a review link. Save it on your phone and in your quick replies."},
+   {"n": 2, "tag": "Reviews", "title": "ASK AT THE RIGHT TIME", "head": "Ask right after a good result.", "body": "Plumber: when the water runs again. Salon: in the mirror. Painter: at the final walk-through."},
+   {"n": 3, "tag": "Reviews", "title": "MAKE IT EASY", "head": "Ask in person, then send the link.", "body": "A WhatsApp link beats saying search for us on Google. A QR code on your counter or invoice helps too."},
+   {"n": 4, "tag": "Reviews", "title": "REPLY TO EVERY ONE", "head": "Short, polite and personal.", "body": "Thank happy customers by name. For a bad one, stay calm, say sorry and offer to fix it offline."},
+   {"n": 5, "tag": "Reviews", "title": "KEEP IT HONEST", "head": "No bought reviews, no gifts, no pressure.", "body": "Ask all your customers, not only the happy ones. One gentle reminder after a few days, then stop."},
+   {"kind": "cta", "small": "Link in bio", "big": "FREE GUIDES AT", "hl": "LEKKERHUSTLE.CO.ZA", "sub": "Free to build, R129 a month to publish"}
+  ],
+  "caption": "Most customers read reviews before they choose a local business.\n\nFive steps: save your review link, ask at the right moment, make it easy, reply to every review, and keep it honest. Ask every customer, every time.\n\nLink in bio for the free guide.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ }
+}
