@@ -36,5 +36,25 @@
       ],
       "caption": "post3.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "woman smiling portrait workshop",
+      "photographer": "Daiji Umemoto",
+      "url": "https://www.pexels.com/photo/portrait-of-a-woman-in-a-knitting-workshop-41104050/"
+    },
+    {
+      "post": "reel2",
+      "query": "frustrated man laptop desk night",
+      "photographer": "Yan Krukau",
+      "url": "https://www.pexels.com/photo/man-in-gray-suit-sitting-on-black-chair-covering-his-face-7793987/"
+    },
+    {
+      "post": "carousel",
+      "query": "smartphone showing five stars rating",
+      "photographer": "Alexey Demidov",
+      "url": "https://www.pexels.com/photo/kazakh-language-learning-app-on-smartphone-32396969/"
+    }
   ]
 }
