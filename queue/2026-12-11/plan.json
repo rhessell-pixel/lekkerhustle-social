@@ -39,16 +39,10 @@
   ],
   "photos": [
     {
-      "post": "reel1",
-      "query": "potter ceramics studio hands",
-      "photographer": "S\u00f3c N\u0103ng \u0110\u1ed9ng",
-      "url": "https://www.pexels.com/photo/close-up-of-hands-crafting-pottery-on-spinning-wheel-31875677/"
-    },
-    {
       "post": "carousel",
-      "query": "hand holding phone cafe counter",
-      "photographer": "iMin Technology",
-      "url": "https://www.pexels.com/photo/person-scanning-a-smartphone-12935080/"
+      "query": "happy customer shop counter",
+      "photographer": "Gustavo Fring",
+      "url": "https://www.pexels.com/photo/female-customers-getting-paper-bags-at-counter-desk-3865901/"
     }
   ]
 }
