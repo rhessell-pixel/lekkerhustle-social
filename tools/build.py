@@ -4,9 +4,10 @@
 
     python3 tools/build.py queue/2026-11-19/content.json
 
-Writes next to the content file: post1.mp4 + post1.txt (reel, 06:30), post2.mp4 + post2.txt (reel, 12:30),
-post3-01.png ... + post3.txt (carousel, 18:30) and plan.json (all three "manual").
-Needs Playwright (chromium) and ffmpeg. Reels are silent on purpose: add a trending sound in the app.
+FROM 11 DEC 2026 (Ruan): ONE reel a day, and every second day also a PHOTO carousel (content.json has "reel1" and, on those days,
+"carousel"; old days with "reel2" still build). Posts are "auto": the website posts them (reel 19:02, carousel 12:07). Reels get
+upbeat brand music baked in (tools/music/track-1..3.m4a). Writes post1.mp4 + post1.txt, post3-01.png ... + post3.txt and plan.json.
+Needs Playwright (chromium) and ffmpeg.
 The same mp4 files can be uploaded to YouTube Shorts.
 
 content.json:
@@ -107,12 +108,12 @@ def photo_for(day: Path, post: str, query, h: int):
         return None
 
 
-def photo_layer(img):
-    """Faded photo: about 50% opacity, saturation down a little, darker top and bottom, lighter in the middle."""
+def photo_layer(img, pos="center", op=.5, dark=.12):
+    """Faded photo: about 50% opacity (carousel slides 75%), saturation down a little, darker top and bottom."""
     if not img:
         return ""
-    return (f'<div style="position:absolute;inset:0;background:url(data:image/jpeg;base64,{base64.b64encode(img).decode()}) center/cover;opacity:.5;filter:saturate(.85) contrast(1.05)"></div>'
-            '<div style="position:absolute;inset:0;background:linear-gradient(rgba(10,10,10,.78),rgba(10,10,10,.12) 38%,rgba(10,10,10,.12) 62%,rgba(10,10,10,.85))"></div>')
+    return (f'<div style="position:absolute;inset:0;background:url(data:image/jpeg;base64,{base64.b64encode(img).decode()}) {pos}/cover;opacity:{op};filter:saturate(.85) contrast(1.05)"></div>'
+            f'<div style="position:absolute;inset:0;background:linear-gradient(rgba(10,10,10,.78),rgba(10,10,10,{dark}) 38%,rgba(10,10,10,{dark}) 62%,rgba(10,10,10,.85))"></div>')
 
 
 def big_size(txt, tall):
@@ -121,13 +122,13 @@ def big_size(txt, tall):
     return base if n <= 18 else int(base * .82) if n <= 32 else int(base * .68) if n <= 52 else int(base * .56)
 
 
-def wrap(w, h, inner, photo=None, strong=False, extra=""):
+def wrap(w, h, inner, photo=None, strong=False, extra="", pos="center", op=.5, dark=.12):
     return f"""<html><head><style>{CSS}</style></head><body><div class="slide" style="width:{w}px;height:{h}px">
-{photo_layer(photo)}<div class="stripe" style="top:0">{STRIPES}</div><div class="stripe" style="bottom:0">{STRIPES}</div>
+{photo_layer(photo, pos, op, dark)}<div class="stripe" style="top:0">{STRIPES}</div><div class="stripe" style="bottom:0">{STRIPES}</div>
 <img class="logo" src="data:image/png;base64,{LOGO}">{inner}<div class="url">lekkerhustle.co.za</div>{extra}</div></body></html>"""
 
 
-def cover_html(w, h, small, big, hl, sub, photo=None):
+def cover_html(w, h, small, big, hl, sub, photo=None, pos="center", op=.5, dark=.12):
     tall = h > 1500
     sz = big_size((big or "") + " " + (hl or ""), tall)
     top = 560 if tall else 300
@@ -135,10 +136,10 @@ def cover_html(w, h, small, big, hl, sub, photo=None):
              f'<div class="b" style="font-size:{sz}px">{escape(big or "")}'
              + (f'<br><span class="h">{escape(hl)}</span>' if hl else "") + '</div>'
              + (f'<div class="u">{escape(sub)}</div>' if sub else "") + '</div>')
-    return wrap(w, h, inner, photo, strong=True)
+    return wrap(w, h, inner, photo, strong=True, pos=pos, op=op, dark=dark)
 
 
-def tip_html(w, h, s, idx, total, photo=None):
+def tip_html(w, h, s, idx, total, photo=None, pos="center", op=.5, dark=.12):
     inner = (f'<div class="tip" style="top:210px">'
              + (f'<div class="num">{escape(str(s["n"]))}</div>' if s.get("n") else "")
              + (f'<div class="tag">{escape(s.get("tag", ""))}</div>' if s.get("tag") else "")
@@ -146,7 +147,7 @@ def tip_html(w, h, s, idx, total, photo=None):
              + (f'<h2>{escape(s["head"])}</h2>' if s.get("head") else "")
              + (f'<p>{escape(s["body"])}</p>' if s.get("body") else "") + '</div>')
     dots = f'<div class="dots" style="bottom:70px">{"".join(f"<i class=on></i>" if k == idx else "<i></i>" for k in range(total))}</div>'
-    return wrap(w, h, inner, photo, extra=dots + (f'<div class="hint" style="bottom:110px">{idx + 1}/{total}</div>' if False else ""))
+    return wrap(w, h, inner, photo, extra=dots, pos=pos, op=op, dark=dark)
 
 
 def shot(page, html, out, w, h):
@@ -161,21 +162,43 @@ def frame_html(f, photo, idx, total):
     return cover_html(1080, 1920, f.get("s", ""), f.get("b", ""), f.get("h", ""), f.get("u", ""), photo if idx == 1 else None)
 
 
+CROPS = ["50% 50%", "20% 30%", "80% 60%", "30% 80%", "70% 20%", "50% 90%", "10% 60%", "90% 40%", "40% 10%"]
+
+
 def slide_html(s, photo, idx, total):
+    """PHOTO CAROUSEL (Ruan, 11 Dec 2026): every slide is a photo (75%, darker in the middle for the text) with its text over it."""
+    kw = dict(pos=CROPS[idx % len(CROPS)], op=.7, dark=.55)
     if s.get("kind") in ("cover", "cta"):
-        return cover_html(1080, 1350, s.get("small", ""), s.get("big", ""), s.get("hl", ""), s.get("sub", ""), photo if idx == 0 else None)
-    return tip_html(1080, 1350, s, idx, total, None)
+        return cover_html(1080, 1350, s.get("small", ""), s.get("big", ""), s.get("hl", ""), s.get("sub", ""), photo, **kw)
+    return tip_html(1080, 1350, s, idx, total, photo, **kw)
+
+
+def add_music(video: Path, secs: float):
+    """Brand music (tools/music/track-1..3.m4a, original upbeat tracks, nothing to license) mixed into the reel; picture copied untouched."""
+    try:
+        import datetime
+        n = (datetime.date.fromisoformat(video.parent.name).toordinal() % 3) + 1
+        track = HERE / "music" / f"track-{n}.m4a"
+        if not track.exists():
+            return
+        tmp = video.with_suffix(".tmp.mp4")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-ss", "0", "-i", str(track), "-t", str(secs), "-map", "0:v", "-map", "1:a",
+                        "-af", f"volume=0.85,afade=t=in:d=0.5,afade=t=out:st={max(0, secs - 1.5):.2f}:d=1.5", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
+                        "-shortest", "-movflags", "+faststart", str(tmp)], check=True)
+        tmp.replace(video)
+    except Exception as e:
+        print("music not added:", e)
 
 
 def main(cfile: Path):
     day = cfile.parent
     c = json.loads(cfile.read_text())
-    for k in ("reel1", "reel2", "carousel"):
-        if k not in c:
-            sys.exit(f'content.json needs "{k}"')
+    if "reel1" not in c:
+        sys.exit('content.json needs "reel1"')
     with sync_playwright() as p:
         b = p.chromium.launch(); page = b.new_page()
-        for n, key in ((1, "reel1"), (2, "reel2")):
+        reels = [(n, key) for n, key in ((1, "reel1"), (2, "reel2")) if key in c]
+        for n, key in reels:
             reel = c[key]; tmp = day / f"_frames{n}"; tmp.mkdir(exist_ok=True)
             fs = reel["frames"]
             rphoto = photo_for(day, key, reel.get("photo"), 1920)
@@ -185,18 +208,25 @@ def main(cfile: Path):
             (tmp / "list.txt").write_text("".join(f"file 'f{i}.png'\nduration {sec}\n" for i in range(1, len(fs) + 1)) + f"file 'f{len(fs)}.png'\n")
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"),
                             "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-an", str(day / f"post{n}.mp4")], check=True)
+            add_music(day / f"post{n}.mp4", len(fs) * sec)
             shutil.rmtree(tmp)
             (day / f"post{n}.txt").write_text(reel["caption"].strip() + "\n")
-        sl = c["carousel"]["slides"]
-        cphoto = photo_for(day, "carousel", c["carousel"].get("photo"), 1350)
-        for i, s in enumerate(sl):
-            shot(page, slide_html(s, cphoto, i, len(sl)), day / f"post3-{i + 1:02d}.png", 1080, 1350)
-        (day / "post3.txt").write_text(c["carousel"]["caption"].strip() + "\n")
+        sl = c.get("carousel", {}).get("slides", [])
+        if sl:
+            cphoto = photo_for(day, "carousel", c["carousel"].get("photo"), 1350)
+            for i, s in enumerate(sl):
+                sp = (photo_for(day, f"carousel-{i + 1}", s.get("photo"), 1350) if i and s.get("photo") else None) or cphoto
+                shot(page, slide_html(s, sp, i, len(sl)), day / f"post3-{i + 1:02d}.png", 1080, 1350)
+            (day / "post3.txt").write_text(c["carousel"]["caption"].strip() + "\n")
         b.close()
-    plan = {"posts": [
-        {"slot": 1, "time": "06:30", "type": "reel", "mode": "manual", "files": ["post1.mp4"], "caption": "post1.txt"},
-        {"slot": 2, "time": "12:30", "type": "reel", "mode": "manual", "files": ["post2.mp4"], "caption": "post2.txt"},
-        {"slot": 3, "time": "18:30", "type": "carousel", "mode": "manual", "files": [f"post3-{i + 1:02d}.png" for i in range(len(sl))], "caption": "post3.txt"}]}
+    # From 11 Dec 2026 (Ruan): all posts are "auto" (the website posts them). Reel 19:02 (SA evening peak), carousel 12:07 (lunch). Odd minutes on purpose.
+    posts = []
+    if sl:
+        posts.append({"slot": 3, "time": "12:07", "type": "carousel", "mode": "auto", "files": [f"post3-{i + 1:02d}.png" for i in range(len(sl))], "caption": "post3.txt"})
+    posts.append({"slot": 1, "time": "19:02", "type": "reel", "mode": "auto", "files": ["post1.mp4"], "caption": "post1.txt"})
+    if "reel2" in c:
+        posts.append({"slot": 2, "time": "17:00", "type": "reel", "mode": "auto", "files": ["post2.mp4"], "caption": "post2.txt"})
+    plan = {"posts": posts}
     if CREDITS:
         plan["photos"] = CREDITS
         USED_FILE.write_text(json.dumps(USED, indent=1) + "\n")

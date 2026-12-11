@@ -1,3 +1,8 @@
+> **From 11 Dec 2026 (Ruan): ONE post a day, and every second day two (a reel + a PHOTO carousel), all `"mode": "auto"` (the website posts them
+> to Instagram; if the Instagram connection is not set up yet it emails them instead), reels with upbeat brand music baked in
+> (tools/music/track-1..3.m4a, original tracks). Reel 19:02, carousel 12:07 (SA time; from posting-time research, 11 Dec).** Two-post days are
+> the even date ordinals (12, 14, 16 Dec ...). The older text below about three manual posts a day no longer applies.
+
 # Lekker Hustle daily social posts
 
 The website (backend, social_posts.py) reads this repo and, at 18:00 SA time every evening, emails Ruan tomorrow's three

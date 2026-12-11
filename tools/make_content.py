@@ -19,12 +19,29 @@ time management for one-person businesses; handling difficult customers; when to
 getting Google reviews; WhatsApp Business basics; writing a quote that wins the job; making a price list; following up politely on
 unpaid invoices; repeat customers and referrals; taking better photos of your work; a simple social media routine; why a website helps"""
 
-RULES = f"""You write tomorrow's three social posts for Lekker Hustle (lekkerhustle.co.za), a South African website builder for small
+def two_post_day(day):
+    """Every second day (even date ordinal; 12 Dec 2026 was the first) also gets a carousel."""
+    return datetime.strptime(day, "%Y-%m-%d").toordinal() % 2 == 0
+
+
+SHAPE_ONE = """Answer with ONLY the JSON object, no markdown, in this shape:
+{"reel1": {"photo": "...", "frames": [{"s": "", "b": "", "h": "", "u": ""}], "caption": "..."}}
+Do NOT write a carousel today."""
+SHAPE_TWO = """THE CAROUSEL IS A PHOTO CAROUSEL: every slide is a full photo with its text over it, so keep slide text short (head about 8 words, body one
+short sentence) and give EVERY slide its own "photo": 2 to 4 English search words for a different, specific stock photo (never a real brand,
+business or famous person, no children).
+Answer with ONLY the JSON object, no markdown, in this shape:
+{"reel1": {"photo": "...", "frames": [{"s": "", "b": "", "h": "", "u": ""}], "caption": "..."},
+  "carousel": {"photo": "...", "slides": [{"photo": "..."}], "caption": "..."}}"""
+
+
+RULES = f"""You write tomorrow's social post(s) for Lekker Hustle (lekkerhustle.co.za), a South African website builder for small
 businesses and side hustlers. Audience: South African small business owners and side hustlers. Subject: HOW TO BUILD A BUSINESS and
 entrepreneur tips. Topics you may draw on: {TOPICS}.
 
-Mix: reel1 (06:30) one punchy entrepreneur tip; reel2 (12:30) a different angle (a myth, a mistake, a checklist); carousel (18:30) one
-topic as 5 to 7 numbered steps. At most ONE of the three may mention the website builder; the others are pure advice.
+FROM 11 DEC 2026 (Ruan): ONE reel a day ("reel1": one punchy entrepreneur tip, a myth, a mistake or a checklist; reels matter most) and, ONLY on a
+two-post day (see below), also a PHOTO CAROUSEL on a different topic as 5 to 7 numbered steps. Posts go up automatically with upbeat music added,
+so never mention sound or music. At most ONE post a day may mention the website builder; the other is pure advice.
 Reels: 3 to 6 frames. FIRST frame a big, bold, curious or relatable hook (never a near-empty frame). Last frame: ONE call to action.
 Frame keys: s (small line), b (big white words), h (gold highlight words), u (optional short line). Keep every line short.
 If a hook promises "4 tips", there must be exactly 4 numbered frames. Carousel: a cover (kind "cover": small, big, hl, sub), numbered tip
@@ -39,10 +56,7 @@ HARD RULES: no emojis anywhere. Never invent statistics, quotes, clients, income
 that are not live (lead capture on published sites, remove-branding, blog writer, full online shop). If you mention pricing say exactly:
 Free to build, R129 a month to publish. General advice only; no legal or tax specifics. Plain confident South African English, a little
 humour, light slang is fine. Do not repeat any topic, hook or angle from the recent posts listed below.
-Answer with ONLY the JSON object, no markdown, in this shape:
-{{"reel1": {{"photo": "...", "frames": [{{"s": "", "b": "", "h": "", "u": ""}}], "caption": "..."}},
-  "reel2": {{"photo": "...", "frames": [...], "caption": "..."}},
-  "carousel": {{"photo": "...", "slides": [...], "caption": "..."}}}}"""
+@@SHAPE@@"""
 
 
 def recent_captions(today):
@@ -53,14 +67,18 @@ def recent_captions(today):
     return "\n".join(out) or "(none yet)"
 
 
-def valid(c):
+def valid(c, day):
     try:
-        for k in ("reel1", "reel2"):
-            fr = c[k]["frames"]
-            assert 3 <= len(fr) <= 6 and all(f.get("b") for f in fr) and c[k]["caption"].strip() and c[k].get("photo")
-        sl = c["carousel"]["slides"]
-        assert 6 <= len(sl) <= 9 and sl[0].get("kind") == "cover" and sl[-1].get("kind") == "cta"
-        assert c["carousel"]["caption"].strip() and c["carousel"].get("photo")
+        c.pop("reel2", None)
+        fr = c["reel1"]["frames"]
+        assert 3 <= len(fr) <= 6 and all(f.get("b") for f in fr) and c["reel1"]["caption"].strip() and c["reel1"].get("photo")
+        if two_post_day(day):
+            sl = c["carousel"]["slides"]
+            assert 6 <= len(sl) <= 9 and sl[0].get("kind") == "cover" and sl[-1].get("kind") == "cta"
+            assert c["carousel"]["caption"].strip() and c["carousel"].get("photo")
+            assert all(x.get("photo") for x in sl[1:]), "every slide needs photo words"
+        else:
+            c.pop("carousel", None)
         blob = json.dumps(c, ensure_ascii=False)
         assert not re.search(r"[\U0001F300-\U0001FAFF☀-➿]", blob)
         return True
@@ -84,11 +102,11 @@ def main():
     if (folder / "plan.json").exists() or (folder / "content.json").exists():
         print("exists"); return
     wd = FLAVOUR[datetime.strptime(day, "%Y-%m-%d").weekday()]
-    prompt = f"{RULES}\n\nThe posts are for {day} ({wd}). Weekly flavour: blend it in, do not force it.\n\nRecent posts (first lines of captions):\n{recent_captions(day)}"
+    prompt = f"{RULES.replace('@@SHAPE@@', SHAPE_TWO if two_post_day(day) else SHAPE_ONE)}\n\nThe posts are for {day} ({wd}). Weekly flavour: blend it in, do not force it.\n\nRecent posts (first lines of captions):\n{recent_captions(day)}"
     for attempt in range(4):
         try:
             c = ask(prompt)
-            if valid(c):
+            if valid(c, day):
                 folder.mkdir(parents=True, exist_ok=True)
                 (folder / "content.json").write_text(json.dumps(c, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
                 print(day); return
