@@ -154,7 +154,8 @@ def shot(page, html, out, w, h):
     page.set_viewport_size({"width": w, "height": h})
     page.set_content(html)
     page.wait_for_timeout(250)
-    page.screenshot(path=str(out), clip={"x": 0, "y": 0, "width": w, "height": h})
+    kw = {"type": "jpeg", "quality": 92} if str(out).endswith(".jpg") else {}   # carousel slides are JPEG: Instagram's API takes JPEG only
+    page.screenshot(path=str(out), clip={"x": 0, "y": 0, "width": w, "height": h}, **kw)
 
 
 def frame_html(f, photo, idx, total):
@@ -216,13 +217,13 @@ def main(cfile: Path):
             cphoto = photo_for(day, "carousel", c["carousel"].get("photo"), 1350)
             for i, s in enumerate(sl):
                 sp = (photo_for(day, f"carousel-{i + 1}", s.get("photo"), 1350) if i and s.get("photo") else None) or cphoto
-                shot(page, slide_html(s, sp, i, len(sl)), day / f"post3-{i + 1:02d}.png", 1080, 1350)
+                shot(page, slide_html(s, sp, i, len(sl)), day / f"post3-{i + 1:02d}.jpg", 1080, 1350)
             (day / "post3.txt").write_text(c["carousel"]["caption"].strip() + "\n")
         b.close()
     # From 11 Dec 2026 (Ruan): all posts are "auto" (the website posts them). Reel 19:02 (SA evening peak), carousel 12:07 (lunch). Odd minutes on purpose.
     posts = []
     if sl:
-        posts.append({"slot": 3, "time": "12:07", "type": "carousel", "mode": "auto", "files": [f"post3-{i + 1:02d}.png" for i in range(len(sl))], "caption": "post3.txt"})
+        posts.append({"slot": 3, "time": "12:07", "type": "carousel", "mode": "auto", "files": [f"post3-{i + 1:02d}.jpg" for i in range(len(sl))], "caption": "post3.txt"})
     posts.append({"slot": 1, "time": "19:02", "type": "reel", "mode": "auto", "files": ["post1.mp4"], "caption": "post1.txt"})
     if "reel2" in c:
         posts.append({"slot": 2, "time": "17:00", "type": "reel", "mode": "auto", "files": ["post2.mp4"], "caption": "post2.txt"})
