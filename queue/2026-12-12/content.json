@@ -1,0 +1,27 @@
+{
+ "reel1": {
+  "photo": "cleaning supplies bucket",
+  "frames": [
+   {"s": "Saturday side hustle", "b": "A cleaning business", "h": "NEEDS A BUCKET, NOT A VAN", "u": "Start with what you can carry"},
+   {"s": "Step 1", "b": "Pick ONE", "h": "CLEAR NICHE", "u": "Move-out cleans, small offices or regular homes"},
+   {"s": "Step 2", "b": "Price per job,", "h": "NOT GUESSWORK", "u": "Your time plus costs plus a small buffer"},
+   {"s": "Step 3", "b": "Agree the scope", "h": "IN WRITING", "u": "Which rooms, ovens, windows. A WhatsApp message will do"},
+   {"s": "Step 4", "b": "Send before-and-after", "h": "PHOTOS", "u": "With the owner's permission. Trust is what you sell"},
+   {"s": "Your turn", "b": "Send this to a friend", "h": "WHO IS STARTING OUT"}
+  ],
+  "caption": "A cleaning business needs a bucket, not a van.\n\nPick one clear niche, price per job after doing the sum, agree the scope in writing, and send before-and-after photos with the owner's permission. Cleaning is a trust business, so referrals matter most.\n\nSend this to a friend who is starting out.\n\n#sidehustleSA #smallbusinessSA #entrepreneurSA #startupSA"
+ },
+ "carousel": {
+  "photo": "woman scheduling content phone desk",
+  "slides": [
+   {"kind": "cover", "small": "Social media without the stress", "big": "A SIMPLE ROUTINE FOR", "hl": "BUSY OWNERS", "sub": "About 30 minutes a day", "photo": "woman scheduling content phone desk"},
+   {"n": 1, "tag": "Routine", "title": "PICK ONE OR TWO PLACES", "head": "Go where your customers are.", "body": "One platform done well beats five done badly.", "photo": "hands holding smartphone social app"},
+   {"n": 2, "tag": "Routine", "title": "FOUR KINDS OF POSTS", "head": "Your work, tips, proof, people.", "body": "Rotate them and you never wonder what to post.", "photo": "baker decorating cake closeup"},
+   {"n": 3, "tag": "Routine", "title": "THREE POSTS A WEEK", "head": "Monday work, Wednesday tip, Friday proof.", "body": "Plan them in one session on the weekend.", "photo": "wall calendar planner pen"},
+   {"n": 4, "tag": "Routine", "title": "REPLY FAST", "head": "Five minutes on messages every day.", "body": "A quick friendly reply often wins the job.", "photo": "man typing message on phone"},
+   {"n": 5, "tag": "Routine", "title": "END WITH ONE ACTION", "head": "Tell people what to do next.", "body": "WhatsApp us for a quote. One clear step.", "photo": "shop owner smiling doorway"},
+   {"kind": "cta", "small": "Save this", "big": "SAVE THIS AND TRY IT", "hl": "THIS WEEK", "sub": "Thirty minutes a day, not all day", "photo": "morning coffee notebook desk"}
+  ],
+  "caption": "Social media can eat your whole day. It does not have to.\n\nPick one or two platforms, rotate four kinds of posts (your work, tips, proof, people), post about three times a week, reply fast, and end every post with one clear action.\n\nSave this for your next planning session.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ }
+}
