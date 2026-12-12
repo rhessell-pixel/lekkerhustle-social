@@ -10,5 +10,13 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "closed sign shop door",
+      "photographer": "Elena",
+      "url": "https://www.pexels.com/photo/a-notice-of-closed-sign-on-the-door-4801686/"
+    }
   ]
 }
