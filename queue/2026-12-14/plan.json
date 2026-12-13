@@ -27,5 +27,61 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "wholesale warehouse buyer boxes",
+      "photographer": "Tiger Lily",
+      "url": "https://www.pexels.com/photo/workers-in-warehouse-4483862/"
+    },
+    {
+      "post": "carousel",
+      "query": "gardener mowing green lawn",
+      "photographer": "Magic K",
+      "url": "https://www.pexels.com/photo/a-person-cutting-grass-with-a-lawn-mower-6728925/"
+    },
+    {
+      "post": "carousel-2",
+      "query": "lawn edging garden path",
+      "photographer": "Neville Hawkins",
+      "url": "https://www.pexels.com/photo/serene-pathway-in-manicured-garden-setting-37095012/"
+    },
+    {
+      "post": "carousel-3",
+      "query": "garden tools wheelbarrow",
+      "photographer": "Magda Ehlers",
+      "url": "https://www.pexels.com/photo/close-up-of-wheelbarrow-6363970/"
+    },
+    {
+      "post": "carousel-4",
+      "query": "overgrown backyard garden",
+      "photographer": "Tien Nguyen",
+      "url": "https://www.pexels.com/photo/wooden-benches-and-table-in-a-garden-17689603/"
+    },
+    {
+      "post": "carousel-5",
+      "query": "writing notes clipboard outdoors",
+      "photographer": "Thirdman",
+      "url": "https://www.pexels.com/photo/a-woman-writing-on-a-document-7653606/"
+    },
+    {
+      "post": "carousel-6",
+      "query": "neat suburban front garden",
+      "photographer": "Mia Vargas",
+      "url": "https://www.pexels.com/photo/photo-of-a-mailbox-and-wooden-signage-9308425/"
+    },
+    {
+      "post": "carousel-7",
+      "query": "pickup truck garden equipment",
+      "photographer": "Karim Tab",
+      "url": "https://www.pexels.com/photo/old-mazda-pickup-on-farm-18655878/"
+    },
+    {
+      "post": "carousel-8",
+      "query": "gardener trimming hedge smiling",
+      "photographer": "Magda Ehlers",
+      "url": "https://www.pexels.com/photo/gardener-trimming-hedges-with-pruning-shears-38936338/"
+    }
   ]
 }
