@@ -1,0 +1,27 @@
+{
+ "reel1": {
+  "photo": "wholesale warehouse buyer boxes",
+  "frames": [
+   {"s": "Starting a business?", "b": "One supplier can", "h": "STOP YOUR WEEK", "u": "No stock, no sale"},
+   {"s": "Ask first", "b": "What is the", "h": "TOTAL COST?", "u": "Price, delivery and minimum order together"},
+   {"s": "Test first", "b": "Place a", "h": "SMALL ORDER", "u": "Check quality and timing before you go big"},
+   {"s": "Plan B", "b": "Line up a", "h": "BACK-UP SUPPLIER", "u": "Have their number before you need it"},
+   {"s": "Before you launch", "b": "Save this", "h": "FOR YOUR NEXT ORDER"}
+  ],
+  "caption": "Starting a business? One late supplier can stop your whole week.\n\nCompare the total cost, test with a small order and keep a back-up for the things you cannot sell without.\n\nSave this for your next order.\n\n#startupSA #smallbusinessSA #entrepreneurSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "gardener mowing green lawn",
+  "slides": [
+   {"kind": "cover", "small": "Start a business", "big": "Start a garden service", "hl": "IN 6 STEPS", "sub": "Small tools, regular clients"},
+   {"n": 1, "tag": "Offer", "title": "PICK ONE SERVICE", "head": "Start with regular maintenance.", "body": "Mowing, edging and weeding can become repeat work.", "photo": "lawn edging garden path"},
+   {"n": 2, "tag": "Tools", "title": "KEEP IT BASIC", "head": "Buy more as the work pays.", "body": "Good second-hand tools are fine to start.", "photo": "garden tools wheelbarrow"},
+   {"n": 3, "tag": "Price", "title": "SEE IT FIRST", "head": "Look before you quote.", "body": "Count time, fuel, waste removal and wear.", "photo": "overgrown backyard garden"},
+   {"n": 4, "tag": "Agree", "title": "WRITE IT DOWN", "head": "Say what is included.", "body": "Put the day, price and extras on one page.", "photo": "writing notes clipboard outdoors"},
+   {"n": 5, "tag": "Customers", "title": "START NEARBY", "head": "Offer neighbours a trial visit.", "body": "One tidy garden gets noticed on the street.", "photo": "neat suburban front garden"},
+   {"n": 6, "tag": "Week", "title": "GROUP BY AREA", "head": "Less driving, more working.", "body": "Give each area its own day.", "photo": "pickup truck garden equipment"},
+   {"kind": "cta", "small": "Know someone handy?", "big": "Send this to them", "hl": "BEFORE THEY START", "sub": "A good plan beats a shiny mower", "photo": "gardener trimming hedge smiling"}
+  ],
+  "caption": "Good with a lawn? That could be your first business.\n\nStart with one service, see the garden before you quote and agree the work in writing.\n\nSend this to a friend who is starting out.\n\n#sidehustleSA #smallbusinessSA #startupSA #lekkerhustle"
+ }
+}
