@@ -10,5 +10,13 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "cafe chalkboard menu",
+      "photographer": "Valeriia Miller",
+      "url": "https://www.pexels.com/photo/black-board-with-message-on-the-street-12123464/"
+    }
   ]
 }
