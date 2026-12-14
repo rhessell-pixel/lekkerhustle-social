@@ -175,11 +175,19 @@ def slide_html(s, photo, idx, total):
 
 
 def add_music(video: Path, secs: float):
-    """Brand music (tools/music/track-1..3.m4a, original upbeat tracks, nothing to license) mixed into the reel; picture copied untouched."""
+    """Brand music mixed into the reel; picture copied untouched. Every reel gets its OWN track (14 Dec 2026, Ruan: "the same song is being
+    used, needs to be different every time"), made by tools/make-reel-music.py from a seed (brand + day + post), so it never repeats or
+    matches PaceShark's. If that fails, one of the three old tracks (tools/music/track-1..3.m4a)."""
     try:
-        import datetime
-        n = (datetime.date.fromisoformat(video.parent.name).toordinal() % 3) + 1
-        track = HERE / "music" / f"track-{n}.m4a"
+        import datetime, shutil
+        track = video.with_suffix(".music.m4a")
+        py = "/usr/bin/python3" if Path("/usr/bin/python3").exists() else (shutil.which("python3") or "python3")
+        made = subprocess.run([py, str(HERE / "make-reel-music.py"), "--seed", f"lh-{video.parent.name}-{video.name}", "--dur", str(secs),
+                               "--out", str(track), "--brand", "lh"]).returncode == 0 and track.exists()
+        if not made:
+            print("own track not made, using a stock one")
+            n = (datetime.date.fromisoformat(video.parent.name).toordinal() % 3) + 1
+            track = HERE / "music" / f"track-{n}.m4a"
         if not track.exists():
             return
         tmp = video.with_suffix(".tmp.mp4")
@@ -187,6 +195,8 @@ def add_music(video: Path, secs: float):
                         "-af", f"volume=0.85,afade=t=in:d=0.5,afade=t=out:st={max(0, secs - 1.5):.2f}:d=1.5", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
                         "-shortest", "-movflags", "+faststart", str(tmp)], check=True)
         tmp.replace(video)
+        if track.name.endswith(".music.m4a"):
+            track.unlink(missing_ok=True)
     except Exception as e:
         print("music not added:", e)
 

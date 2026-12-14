@@ -36,7 +36,7 @@ jobs:
       - name: Install ffmpeg and Playwright
         if: steps.words.outputs.result != 'exists'
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy >/dev/null
           pip install playwright >/dev/null && playwright install --with-deps chromium >/dev/null
       - name: Build with photos
         if: steps.words.outputs.result != 'exists'
