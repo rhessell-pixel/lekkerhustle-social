@@ -27,5 +27,61 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "wallet cash coins on desk",
+      "photographer": "Angie Reyes",
+      "url": "https://www.pexels.com/photo/philippine-money-on-black-surface-6921969/"
+    },
+    {
+      "post": "carousel",
+      "query": "small business owner laptop notebook",
+      "photographer": "Ivan S",
+      "url": "https://www.pexels.com/photo/person-using-macbook-pro-on-brown-wooden-table-4491912/"
+    },
+    {
+      "post": "carousel-2",
+      "query": "typing message on smartphone",
+      "photographer": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/close-up-view-of-man-texting-on-phone-10376167/"
+    },
+    {
+      "post": "carousel-3",
+      "query": "person writing in notebook cafe",
+      "photographer": "Ono  Kosuki",
+      "url": "https://www.pexels.com/photo/african-american-entrepreneur-working-in-cafe-5647660/"
+    },
+    {
+      "post": "carousel-4",
+      "query": "calculator receipts desk",
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/person-writing-on-a-sticky-note-7680751/"
+    },
+    {
+      "post": "carousel-5",
+      "query": "padlock laptop keyboard",
+      "photographer": "Castorly Stock",
+      "url": "https://www.pexels.com/photo/black-and-white-computer-keyboard-4065748/"
+    },
+    {
+      "post": "carousel-6",
+      "query": "handshake customer shop counter",
+      "photographer": "Steph Quernemoen",
+      "url": "https://www.pexels.com/photo/smiling-woman-working-at-a-thrift-store-counter-34478374/"
+    },
+    {
+      "post": "carousel-7",
+      "query": "weekly planner pen coffee",
+      "photographer": "Tara Winstead",
+      "url": "https://www.pexels.com/photo/flatlay-photo-of-weekly-planner-6690924/"
+    },
+    {
+      "post": "carousel-8",
+      "query": "two friends chatting phone cafe",
+      "photographer": "Ketut Subiyanto",
+      "url": "https://www.pexels.com/photo/man-in-black-t-shirt-looking-at-the-phone-of-man-in-denim-shirt-in-pub-5055180/"
+    }
   ]
 }
