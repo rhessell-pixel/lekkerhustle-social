@@ -1,0 +1,27 @@
+{
+ "reel1": {
+  "photo": "wallet cash coins on desk",
+  "frames": [
+   {"s": "Own a small business?", "b": "Do you get a", "h": "PAY DAY?", "u": "Or do you just dip into the till?"},
+   {"s": "Step 1", "b": "Pick a", "h": "FIXED AMOUNT", "u": "One you can keep up in a slow month"},
+   {"s": "Step 2", "b": "Pay it on the", "h": "SAME DAY", "u": "Move it from the business to you, every month"},
+   {"s": "Step 3", "b": "Leave the rest", "h": "IN THE BUSINESS", "u": "It becomes your buffer for slow months"},
+   {"s": "Give yourself a pay day", "b": "Save this", "h": "FOR MONTH END"}
+  ],
+  "caption": "Own a small business? Do you get a pay day, or do you just dip into the till?\n\nPick a fixed amount you can keep up, pay it on the same day each month and leave the rest in the business as a buffer.\n\nSave this for month end.\n\n#smallbusinessSA #moneytips #entrepreneurSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "small business owner laptop notebook",
+  "slides": [
+   {"kind": "cover", "small": "Small business tips", "big": "Using AI at work", "hl": "6 SAFE HABITS", "sub": "Save time without the risk"},
+   {"n": 1, "tag": "Messages", "title": "DRAFT, THEN EDIT", "head": "Let it write the first version.", "body": "Then make it sound like you.", "photo": "typing message on smartphone"},
+   {"n": 2, "tag": "Context", "title": "GIVE REAL DETAILS", "head": "Say who you are and who it is for.", "body": "Better details give a better draft.", "photo": "person writing in notebook cafe"},
+   {"n": 3, "tag": "Facts", "title": "CHECK EVERY NUMBER", "head": "It can sound sure and be wrong.", "body": "Check prices, dates and rules yourself.", "photo": "calculator receipts desk"},
+   {"n": 4, "tag": "Privacy", "title": "KEEP IT PRIVATE", "head": "No customer names or bank details.", "body": "Take out personal details before you paste.", "photo": "padlock laptop keyboard"},
+   {"n": 5, "tag": "Honesty", "title": "NO FAKE REVIEWS", "head": "Use real customers only.", "body": "Never present made-up work as yours.", "photo": "handshake customer shop counter"},
+   {"n": 6, "tag": "Start", "title": "ONE TASK FIRST", "head": "Try it on one weekly job.", "body": "Follow-up messages are a good start.", "photo": "weekly planner pen coffee"},
+   {"kind": "cta", "small": "Know a busy owner?", "big": "Send this to them", "hl": "THEY WILL THANK YOU", "sub": "Work smarter, stay honest", "photo": "two friends chatting phone cafe"}
+  ],
+  "caption": "Using AI in your business? Six habits that keep it safe.\n\nLet it draft, but check every number, keep customer details private and never use it for fake reviews.\n\nSend this to a friend who is starting out.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ }
+}
