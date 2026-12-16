@@ -10,5 +10,13 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "artist sketching at desk",
+      "photographer": "Nur Demirba\u015f",
+      "url": "https://www.pexels.com/photo/close-up-of-artist-sketching-with-crayons-33539392/"
+    }
   ]
 }
