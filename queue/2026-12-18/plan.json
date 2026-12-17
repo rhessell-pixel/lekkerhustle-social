@@ -27,5 +27,61 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "woman searching phone street",
+      "photographer": "Mitzi Mohana",
+      "url": "https://www.pexels.com/photo/person-holding-black-smartphonbe-1581614/"
+    },
+    {
+      "post": "carousel",
+      "query": "tradesman checking phone van",
+      "photographer": "Pavel Danilyuk",
+      "url": "https://www.pexels.com/photo/man-holding-a-clipboard-with-documents-6407539/"
+    },
+    {
+      "post": "carousel-2",
+      "query": "desk calendar circled date",
+      "photographer": "Steppe Walker",
+      "url": "https://www.pexels.com/photo/close-up-of-february-2027-calendar-page-41550558/"
+    },
+    {
+      "post": "carousel-3",
+      "query": "list ledger pen table",
+      "photographer": "Tima Miroshnichenko",
+      "url": "https://www.pexels.com/photo/white-pen-on-open-notebook-5717022/"
+    },
+    {
+      "post": "carousel-4",
+      "query": "hands typing message phone",
+      "photographer": "MART  PRODUCTION",
+      "url": "https://www.pexels.com/photo/person-in-gray-shirt-holding-black-smartphone-7641426/"
+    },
+    {
+      "post": "carousel-5",
+      "query": "woman phone call office",
+      "photographer": "Felicity Tai",
+      "url": "https://www.pexels.com/photo/woman-in-long-sleeves-talking-on-the-phone-7964504/"
+    },
+    {
+      "post": "carousel-6",
+      "query": "two people agreeing handshake table",
+      "photographer": "Bia Limova",
+      "url": "https://www.pexels.com/photo/professional-handshake-in-business-meeting-33175650/"
+    },
+    {
+      "post": "carousel-7",
+      "query": "closed workshop toolbox",
+      "photographer": "MART  PRODUCTION",
+      "url": "https://www.pexels.com/photo/a-light-box-in-a-tool-box-7640990/"
+    },
+    {
+      "post": "carousel-8",
+      "query": "relaxed business owner coffee shop",
+      "photographer": "Vitaly Gariev",
+      "url": "https://www.pexels.com/photo/cafe-owner-in-cozy-coffee-shop-interior-36729739/"
+    }
   ]
 }
