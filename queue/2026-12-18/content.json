@@ -1,0 +1,28 @@
+{
+ "reel1": {
+  "photo": "woman searching phone street",
+  "frames": [
+   {"s": "Getting found online", "b": "Nobody types", "h": "\"QUALITY SERVICE\"", "u": "So what do they search?"},
+   {"s": "Often this", "b": "The job and", "h": "THE PLACE", "u": "Like \"geyser repairs Claremont\""},
+   {"s": "Step 1", "b": "List your services in", "h": "PLAIN WORDS", "u": "The words your customers use"},
+   {"s": "Step 2", "b": "Give each main service", "h": "ITS OWN HEADING"},
+   {"s": "Step 3", "b": "Name only the areas", "h": "YOU REALLY SERVE", "u": "On your website and Google profile"},
+   {"s": "Your turn", "b": "Comment your", "h": "SERVICE AND TOWN"}
+  ],
+  "caption": "Would a customer ever type your slogan into Google?\n\nPeople often search for the job and the place. Say both in plain words on your website and your Google profile.\n\nComment your service and town.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "tradesman checking phone van",
+  "slides": [
+   {"kind": "cover", "photo": "tradesman checking phone van", "small": "Money owed to you", "big": "Still not paid?", "hl": "FOLLOW UP", "sub": "Politely, step by step"},
+   {"n": 1, "photo": "desk calendar circled date", "tag": "Late payments", "title": "AGREE FIRST", "head": "Put payment terms in the quote", "body": "Say when you expect to be paid."},
+   {"n": 2, "photo": "list ledger pen table", "tag": "Late payments", "title": "KEEP A LIST", "head": "Check it on the same day weekly", "body": "Who owes, how much and by when."},
+   {"n": 3, "photo": "hands typing message phone", "tag": "Late payments", "title": "REMIND EARLY", "head": "Assume they simply forgot", "body": "Send the invoice again with your banking details."},
+   {"n": 4, "photo": "woman phone call office", "tag": "Late payments", "title": "THEN CALL", "head": "A week late? Message and phone", "body": "Ask if anything is wrong and when to expect payment."},
+   {"n": 5, "photo": "two people agreeing handshake table", "tag": "Late payments", "title": "OFFER A PLAN", "head": "Part payments beat silence", "body": "Get the amounts and dates in writing."},
+   {"n": 6, "photo": "closed workshop toolbox", "tag": "Late payments", "title": "HOLD NEW WORK", "head": "Give a clear new deadline", "body": "Pause further jobs until the account is settled."},
+   {"kind": "cta", "photo": "relaxed business owner coffee shop", "small": "Next time you wait", "big": "Save", "hl": "THIS", "sub": "Stay calm and keep it in writing"}
+  ],
+  "caption": "Chasing money feels awkward. Waiting longer does not make it easier.\n\nAgree terms first, remind early and keep everything in writing.\n\nSave this for your next late payment.\n\n#smallbusinessSA #entrepreneurSA #sidehustleSA #moneytips #lekkerhustle"
+ }
+}
