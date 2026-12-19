@@ -1,0 +1,28 @@
+{
+ "reel1": {
+  "photo": "notebook pen desk morning",
+  "frames": [
+   {"s": "Sunday question", "b": "What did your business teach you", "h": "THIS YEAR?", "u": "Take two minutes"},
+   {"s": "Think of", "b": "One thing that", "h": "WORKED", "u": "Do more of it next year"},
+   {"s": "Then", "b": "One thing that", "h": "DRAINED YOU", "u": "Time, money or energy"},
+   {"s": "Then", "b": "One thing you will", "h": "CHANGE", "u": "Just one, not ten"},
+   {"s": "Write it down", "b": "Three lines on", "h": "ONE PAGE", "u": "Put it where you will see it"},
+   {"s": "Your turn", "b": "Comment your", "h": "ONE LESSON"}
+  ],
+  "caption": "What did your business teach you this year?\n\nThink of one thing that worked, one thing that drained you and one thing you will change. Write all three on one page.\n\nComment your one lesson below.\n\n#smallbusinessSA #entrepreneurSA #sidehustleSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "phone photographing handmade product window light",
+  "slides": [
+   {"kind": "cover", "photo": "phone photographing handmade product window light", "small": "Photos of your work", "big": "Better photos,", "hl": "NO NEW CAMERA", "sub": "Six habits for your phone"},
+   {"n": 1, "photo": "window daylight table", "tag": "Phone photos", "title": "USE DAYLIGHT", "head": "Face a window or shoot outside", "body": "Skip the flash and harsh direct sun."},
+   {"n": 2, "photo": "wiping phone camera lens cloth", "tag": "Phone photos", "title": "WIPE THE LENS", "head": "A smudge makes every photo blurry", "body": "A soft cloth takes five seconds."},
+   {"n": 3, "photo": "steady hands holding phone", "tag": "Phone photos", "title": "STAY STEADY", "head": "Hold with both hands", "body": "Tuck your elbows in or rest the phone on something."},
+   {"n": 4, "photo": "tidy wooden table plain background", "tag": "Phone photos", "title": "CLEAR THE CLUTTER", "head": "Check the background first", "body": "Move tools, bins and mess out of the frame."},
+   {"n": 5, "photo": "phone camera grid screen", "tag": "Phone photos", "title": "KEEP IT LEVEL", "head": "Switch on the camera grid", "body": "Straight lines look neat and professional."},
+   {"n": 6, "photo": "close up craftsperson hands working", "tag": "Phone photos", "title": "MOVE CLOSER", "head": "Tap the screen to focus", "body": "Take several shots and pick the best one."},
+   {"kind": "cta", "photo": "market stall display neat products", "small": "Want more like this?", "big": "Free guides:", "hl": "LINK IN BIO", "sub": "Always ask before you photograph a customer's home"}
+  ],
+  "caption": "Your phone is already good enough to show off your work.\n\nDaylight, a clean lens, a steady hand, a tidy background, straight lines and a closer look. Six habits, no new camera.\n\nFree guides: link in bio.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ }
+}
