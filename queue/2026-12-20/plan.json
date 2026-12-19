@@ -27,5 +27,61 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "notebook pen desk morning",
+      "photographer": "Markus Spiske",
+      "url": "https://www.pexels.com/photo/cup-smartphone-desk-notebook-97987/"
+    },
+    {
+      "post": "carousel",
+      "query": "phone photographing handmade product window light",
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/studio-indoors-equipment-copy-space-4268512/"
+    },
+    {
+      "post": "carousel-2",
+      "query": "window daylight table",
+      "photographer": "Matteo Basile",
+      "url": "https://www.pexels.com/photo/desks-and-chairs-in-passage-15361907/"
+    },
+    {
+      "post": "carousel-3",
+      "query": "wiping phone camera lens cloth",
+      "photographer": "Nenyasha Manzvera",
+      "url": "https://www.pexels.com/photo/a-cellphone-on-a-wooden-surface-12794495/"
+    },
+    {
+      "post": "carousel-4",
+      "query": "steady hands holding phone",
+      "photographer": "J\u00c9SHOOTS",
+      "url": "https://www.pexels.com/photo/device-electronics-hands-mobile-phone-242427/"
+    },
+    {
+      "post": "carousel-5",
+      "query": "tidy wooden table plain background",
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/eyeglasses-and-notebook-on-the-table-8092421/"
+    },
+    {
+      "post": "carousel-6",
+      "query": "phone camera grid screen",
+      "photographer": "Jakub Zerdzicki",
+      "url": "https://www.pexels.com/photo/modern-smartphone-on-blue-grid-surface-37539124/"
+    },
+    {
+      "post": "carousel-7",
+      "query": "close up craftsperson hands working",
+      "photographer": "Anna Shvets",
+      "url": "https://www.pexels.com/photo/craftsman-holding-a-woodplank-5711774/"
+    },
+    {
+      "post": "carousel-8",
+      "query": "market stall display neat products",
+      "photographer": "Quang Nguyen Vinh",
+      "url": "https://www.pexels.com/photo/wooden-street-stall-with-fruits-and-vegetables-11669641/"
+    }
   ]
 }
