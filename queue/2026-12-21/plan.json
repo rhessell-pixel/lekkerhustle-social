@@ -10,5 +10,13 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "two friends talking coffee",
+      "photographer": "KATRIN  BOLOVTSOVA",
+      "url": "https://www.pexels.com/photo/photo-of-women-talking-to-each-other-4051137/"
+    }
   ]
 }
