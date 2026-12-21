@@ -1,0 +1,28 @@
+{
+ "reel1": {
+  "photo": "woman market stall owner smiling",
+  "frames": [
+   {"s": "Getting customers", "b": "Can you explain what you sell in", "h": "ONE SENTENCE?", "u": "If not, customers will not get it either"},
+   {"s": "Use this", "b": "I help", "h": "WHO", "u": "Who is it for?"},
+   {"s": "Then", "b": "With", "h": "WHAT", "u": "What do they get from you?"},
+   {"s": "And", "b": "In", "h": "WHERE", "u": "Your suburb, town or area"},
+   {"s": "Made-up example", "b": "I fix leaking taps and geysers in the", "h": "SOUTHERN SUBURBS", "u": "Same-day call-out"},
+   {"s": "Your turn", "b": "Comment your", "h": "ONE-LINER"}
+  ],
+  "caption": "Can you explain what you sell in one sentence?\n\nTry: I help [who] with [what], in [where]. People cannot buy what they do not understand.\n\nComment your one-liner and I will tell you if it is clear.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "friends chatting over coffee phone",
+  "slides": [
+   {"kind": "cover", "photo": "friends chatting over coffee phone", "small": "Getting customers", "big": "Your first 10", "hl": "CUSTOMERS", "sub": "Where they usually come from"},
+   {"n": 1, "photo": "person typing message on phone", "tag": "Customers 1 to 3", "title": "PEOPLE YOU KNOW", "head": "Message them one by one", "body": "Friends, family and colleagues. Not a mass broadcast."},
+   {"n": 2, "photo": "two people shaking hands", "tag": "Customers 4 to 6", "title": "ASK FOR A NAME", "head": "Do you know one person who needs this?", "body": "A clear question is easy to answer."},
+   {"n": 3, "photo": "neighbours talking over fence", "tag": "Customers 7 to 8", "title": "LOCAL GROUPS", "head": "Be helpful, not spammy", "body": "Read the group rules before you post."},
+   {"n": 4, "photo": "shop owner chatting with partner business", "tag": "Customers 9 to 10", "title": "PARTNERS", "head": "Businesses that meet your customers", "body": "Ask if they can refer you."},
+   {"n": 5, "photo": "notebook pen list on table", "tag": "Keep track", "title": "WRITE IT DOWN", "head": "Who, when and what they said", "body": "A notebook works fine."},
+   {"n": 6, "photo": "reading reply on smartphone", "tag": "Follow up", "title": "ONE FOLLOW-UP", "head": "A few days later, one friendly message", "body": "Many jobs go to the one who followed up."},
+   {"kind": "cta", "photo": "relaxed small business owner notebook", "small": "Starting out?", "big": "Save", "hl": "THIS", "sub": "Message three people today"}
+  ],
+  "caption": "Your first customers rarely come from adverts.\n\nThey tend to come from people who know you, introductions, local groups and a polite follow-up. Keep a simple list so you can see what works.\n\nSave this for when you start.\n\n#smallbusinessSA #entrepreneurSA #startupSA #moneytips"
+ }
+}
