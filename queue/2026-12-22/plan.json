@@ -27,5 +27,61 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "woman market stall owner smiling",
+      "photographer": "Ali  Alc\u00e1ntara",
+      "url": "https://www.pexels.com/photo/smiling-woman-selling-on-market-16817328/"
+    },
+    {
+      "post": "carousel",
+      "query": "friends chatting over coffee phone",
+      "photographer": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/love-coffee-cup-relaxation-6669782/"
+    },
+    {
+      "post": "carousel-2",
+      "query": "person typing message on phone",
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/hands-of-a-woman-with-red-nails-typing-on-a-smartphone-6963601/"
+    },
+    {
+      "post": "carousel-3",
+      "query": "two people shaking hands",
+      "photographer": "Felicity Tai",
+      "url": "https://www.pexels.com/photo/close-up-photo-of-people-shaking-hands-7964468/"
+    },
+    {
+      "post": "carousel-4",
+      "query": "neighbours talking over fence",
+      "photographer": "Anete Lusina",
+      "url": "https://www.pexels.com/photo/cheerful-men-chatting-on-backyard-and-drinking-beer-5239522/"
+    },
+    {
+      "post": "carousel-5",
+      "query": "shop owner chatting with partner business",
+      "photographer": "Vitaly Gariev",
+      "url": "https://www.pexels.com/photo/young-cafe-owners-smiling-in-apron-attire-36729740/"
+    },
+    {
+      "post": "carousel-6",
+      "query": "notebook pen list on table",
+      "photographer": "Leeloo The First",
+      "url": "https://www.pexels.com/photo/an-open-notebook-with-notes-7818107/"
+    },
+    {
+      "post": "carousel-7",
+      "query": "reading reply on smartphone",
+      "photographer": "Pixabay",
+      "url": "https://www.pexels.com/photo/person-holding-smartphone-while-sitting-267447/"
+    },
+    {
+      "post": "carousel-8",
+      "query": "relaxed small business owner notebook",
+      "photographer": "Pavel Danilyuk",
+      "url": "https://www.pexels.com/photo/woman-in-graypla-sweater-sitting-on-chair-6763927/"
+    }
   ]
 }
