@@ -10,5 +10,13 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "calculator receipts desk",
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/woman-holding-a-pink-calculator-7680741/"
+    }
   ]
 }
