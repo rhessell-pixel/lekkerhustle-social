@@ -26,5 +26,55 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "shopper comparing price tags",
+      "photographer": "Sam Lion",
+      "url": "https://www.pexels.com/photo/women-shopping-in-a-clothing-store-5709656/"
+    },
+    {
+      "post": "carousel",
+      "query": "busy outdoor market stalls",
+      "photographer": "Ph\u00e1t Tr\u01b0\u01a1ng",
+      "url": "https://www.pexels.com/photo/bustling-asian-market-with-diverse-goods-stalls-40772733/"
+    },
+    {
+      "post": "carousel-2",
+      "query": "shoppers walking market aisle",
+      "photographer": "Andre Moura",
+      "url": "https://www.pexels.com/photo/person-standing-on-pathway-near-store-3294472/"
+    },
+    {
+      "post": "carousel-3",
+      "query": "person typing message on phone",
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/hands-of-a-woman-with-red-nails-using-a-smartphone-6963599/"
+    },
+    {
+      "post": "carousel-4",
+      "query": "neat jars on wooden table",
+      "photographer": "ready made",
+      "url": "https://www.pexels.com/photo/clear-glass-jars-on-table-3847472/"
+    },
+    {
+      "post": "carousel-5",
+      "query": "calculator notebook cash",
+      "photographer": "olia danilevich",
+      "url": "https://www.pexels.com/photo/white-notebook-on-the-table-5466798/"
+    },
+    {
+      "post": "carousel-6",
+      "query": "hands counting coins notebook",
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/a-person-counting-his-money-6328946/"
+    },
+    {
+      "post": "carousel-7",
+      "query": "smiling stall owner customer",
+      "photographer": "Mahidul Islam Nakib",
+      "url": "https://www.pexels.com/photo/street-vendor-at-outdoor-market-stall-40943681/"
+    }
   ]
 }
