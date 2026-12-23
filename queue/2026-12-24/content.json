@@ -1,0 +1,27 @@
+{
+ "reel1": {
+  "photo": "shopper comparing price tags",
+  "frames": [
+   {"s": "Myth", "b": "The cheapest price", "h": "always wins", "u": ""},
+   {"s": "The catch", "b": "The cheapest customers are often", "h": "the hardest to keep", "u": "and the slowest to pay"},
+   {"s": "1", "b": "Work out your costs", "h": "and your own pay", "u": "That is your price floor"},
+   {"s": "2", "b": "Look at what others charge", "h": "", "u": "Three or four similar jobs in your area"},
+   {"s": "3", "b": "Show what is", "h": "included", "u": "A clear price builds trust"},
+   {"s": "Save this", "b": "Price for the job,", "h": "not the crowd", "u": "Save this for your next quote"}
+  ],
+  "caption": "Myth: the cheapest price always wins.\n\nThe cheapest customers are often the hardest to keep and the slowest to pay. Work out your costs and your own pay first, check what others charge, then show clearly what your price includes.\n\nSave this for your next quote.\n\n#smallbusinessSA #entrepreneurSA #moneytips #startupSA"
+ },
+ "carousel": {
+  "photo": "busy outdoor market stalls",
+  "slides": [
+   {"kind": "cover", "small": "Market day", "big": "Will your stall", "hl": "actually pay?", "sub": "5 things to check before you book the spot", "photo": "busy outdoor market stalls"},
+   {"n": 1, "tag": "Stall tips", "title": "VISIT FIRST", "head": "Go once as a customer.", "body": "Count who stops at stalls like yours and what they buy.", "photo": "shoppers walking market aisle"},
+   {"n": 2, "tag": "Stall tips", "title": "ASK ABOUT RULES", "head": "Check you are allowed to trade.", "body": "Ask the organiser and your municipality, in writing.", "photo": "person typing message on phone"},
+   {"n": 3, "tag": "Stall tips", "title": "KEEP IT SMALL", "head": "One hero product, a few extras.", "body": "Five to ten easy items sell faster than forty.", "photo": "neat jars on wooden table"},
+   {"n": 4, "tag": "Stall tips", "title": "PRICE THE DAY", "head": "Add the stall fee and your time.", "body": "Know how many sales cover the day before you go.", "photo": "calculator notebook cash"},
+   {"n": 5, "tag": "Stall tips", "title": "COUNT IT UP", "head": "Write down the day's numbers.", "body": "Money in, money spent, what sold out, what did not.", "photo": "hands counting coins notebook"},
+   {"kind": "cta", "small": "Free guides", "big": "Make every stall", "hl": "day count", "sub": "Save this for your next market", "photo": "smiling stall owner customer"}
+  ],
+  "caption": "Will your stall actually pay for the day?\n\nBefore you book a spot: visit as a customer, ask about permission, keep your range small, price in the stall fee and your time, then count the day afterwards.\n\nSave this for your next market.\n\n#smallbusinessSA #sidehustleSA #entrepreneurSA #lekkerhustle"
+ }
+}
