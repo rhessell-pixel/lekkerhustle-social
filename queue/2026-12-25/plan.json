@@ -10,5 +10,13 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "electrician van street suburb",
+      "photographer": "Rene Terp",
+      "url": "https://www.pexels.com/photo/smiling-man-in-workwear-holding-tools-13821194/"
+    }
   ]
 }
