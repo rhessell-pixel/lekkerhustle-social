@@ -1,0 +1,27 @@
+{
+ "reel1": {
+  "photo": "washing car with sponge",
+  "frames": [
+   {"s": "Side hustle", "b": "Start a car wash", "h": "with buckets", "u": ""},
+   {"s": "The catch", "b": "Ask first:", "h": "water and power", "u": "Some customers and complexes do not allow washing"},
+   {"s": "1", "b": "Start with a", "h": "three-item menu", "u": "Exterior, exterior and interior, full detail"},
+   {"s": "2", "b": "Price the", "h": "whole job", "u": "Your time, products and the trip there"},
+   {"s": "3", "b": "Go after", "h": "regulars", "u": "Office parks, small fleets, neighbours"},
+   {"s": "Save this", "b": "Clean cloths,", "h": "clear prices", "u": "Save this for your first wash"}
+  ],
+  "caption": "Want a side hustle that starts with buckets and cloths?\n\nA mobile car wash can begin small. Ask about water and power before you promise anything, keep a three-item menu, price the whole job including travel, and chase regular customers instead of one-offs.\n\nSave this for your first wash.\n\n#sidehustleSA #smallbusinessSA #entrepreneurSA #startupSA"
+ },
+ "carousel": {
+  "photo": "tutor helping student notebook",
+  "slides": [
+   {"kind": "cover", "small": "Tutoring side hustle", "big": "Teach for money?", "hl": "Set these rules", "sub": "5 things to agree with parents first", "photo": "tutor helping student notebook"},
+   {"n": 1, "tag": "Tutor tips", "title": "ONE SUBJECT", "head": "Pick what you teach best.", "body": "One subject and level is easier to explain and refer.", "photo": "maths textbook and pencil"},
+   {"n": 2, "tag": "Tutor tips", "title": "PRICE IT", "head": "Charge for prep, not just the hour.", "body": "Add venue and travel costs before you name a price.", "photo": "calculator notebook desk"},
+   {"n": 3, "tag": "Tutor tips", "title": "CANCELLATIONS", "head": "Agree notice up front.", "body": "Say what happens when a lesson is missed.", "photo": "wall calendar planner"},
+   {"n": 4, "tag": "Tutor tips", "title": "NO PROMISES", "head": "Never promise a mark.", "body": "Promise your effort, preparation and honest feedback.", "photo": "pen writing checklist"},
+   {"n": 5, "tag": "Tutor tips", "title": "PROTECT PRIVACY", "head": "Ask before you share.", "body": "No photos or details of a learner without parent permission.", "photo": "phone lying on desk"},
+   {"kind": "cta", "small": "Free guides", "big": "Teach with", "hl": "clear rules", "sub": "Send this to a friend who is starting out", "photo": "two people talking at table"}
+  ],
+  "caption": "Thinking of tutoring for extra money?\n\nMost problems come from unclear expectations. Before the first lesson, agree your subject and level, your price, a cancellation rule and how you will report back. Never promise a mark, and ask before sharing anything about a learner.\n\nSend this to a friend who is starting out.\n\n#sidehustleSA #smallbusinessSA #entrepreneurSA #lekkerhustle"
+ }
+}
