@@ -10,5 +10,13 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "two people shaking hands outdoors",
+      "photographer": "Bia Limova",
+      "url": "https://www.pexels.com/photo/professional-handshake-between-business-partners-33175653/"
+    }
   ]
 }
