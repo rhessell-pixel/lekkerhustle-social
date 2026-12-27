@@ -1,0 +1,27 @@
+{
+ "reel1": {
+  "photo": "notebook plan on desk morning",
+  "frames": [
+   {"s": "Starting a business?", "b": "Your first month", "h": "is not for building", "u": ""},
+   {"s": "Month 1", "b": "Sell a small", "h": "version first", "u": "Get one person outside your circle to pay"},
+   {"s": "Month 2", "b": "Write down", "h": "every rand", "u": "Every sale, every cost, keep the receipts"},
+   {"s": "Month 3", "b": "Know your", "h": "cost per sale", "u": "And the one problem that keeps coming back"},
+   {"s": "Then", "b": "Get found,", "h": "bring people back", "u": "Only after the basics work"},
+   {"s": "Save this", "b": "Prove it first,", "h": "polish it later", "u": "Save this for your first quarter"}
+  ],
+  "caption": "Starting a business? Your first month is not for building. It is for proving.\n\nMonth 1: sell a small version of your offer to someone outside your close circle. Month 2: write down every sale and cost and keep the receipts. Month 3: work out what one sale really costs you and fix the problem that keeps coming back. Only then spend time on getting found.\n\nSave this for your first quarter.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "weekly planner and coffee",
+  "slides": [
+   {"kind": "cover", "small": "Business goals", "big": "Grow the business?", "hl": "Make it checkable", "sub": "5 steps to goals you can track", "photo": "weekly planner and coffee"},
+   {"n": 1, "tag": "Goals", "title": "START HERE", "head": "Know where you stand today.", "body": "Write down enquiries, sales, costs and what is owed.", "photo": "notebook with numbers"},
+   {"n": 2, "tag": "Goals", "title": "MAX THREE", "head": "Pick no more than three goals.", "body": "Choose the ones that fix your biggest problem now.", "photo": "three sticky notes on wall"},
+   {"n": 3, "tag": "Goals", "title": "ADD A NUMBER", "head": "Add a number and a date.", "body": "Get more customers becomes 5 to 8 enquiries a week by a set date.", "photo": "wall calendar circled date"},
+   {"n": 4, "tag": "Goals", "title": "WEEKLY ACTIONS", "head": "Plan what you control.", "body": "You cannot force a sale, but you can send the follow-up.", "photo": "person typing message on phone"},
+   {"n": 5, "tag": "Goals", "title": "30 MINUTES", "head": "Check it once a week.", "body": "Same slot, same page, then adjust without guilt.", "photo": "pen and checklist on desk"},
+   {"kind": "cta", "small": "Free guides", "big": "Goals you can", "hl": "actually check", "sub": "Free guides: link in bio", "photo": "small business owner smiling workshop"}
+  ],
+  "caption": "Want to grow your business? \"Get more customers\" gives you nothing to do on Tuesday.\n\nStart from where you are today, pick no more than three goals, give each one a number and a date, then list the weekly actions you control. Check it for 30 minutes once a week and adjust without guilt.\n\nFree guides: link in bio.\n\n#smallbusinessSA #entrepreneurSA #moneytips #lekkerhustle"
+ }
+}
