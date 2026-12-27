@@ -26,5 +26,55 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "notebook plan on desk morning",
+      "photographer": "Steve A Johnson",
+      "url": "https://www.pexels.com/photo/focus-photography-of-black-ballpoint-pen-on-ticker-949218/"
+    },
+    {
+      "post": "carousel",
+      "query": "weekly planner and coffee",
+      "photographer": "Tara Winstead",
+      "url": "https://www.pexels.com/photo/top-view-of-a-weekly-planner-on-a-knitted-surface-6690214/"
+    },
+    {
+      "post": "carousel-2",
+      "query": "notebook with numbers",
+      "photographer": "Black  ice",
+      "url": "https://www.pexels.com/photo/black-framed-eyeglasses-beside-notebook-1314539/"
+    },
+    {
+      "post": "carousel-3",
+      "query": "three sticky notes on wall",
+      "photographer": "KATRIN  BOLOVTSOVA",
+      "url": "https://www.pexels.com/photo/neat-row-of-pastel-post-it-notes-6193934/"
+    },
+    {
+      "post": "carousel-4",
+      "query": "wall calendar circled date",
+      "photographer": "Matheus Bertelli",
+      "url": "https://www.pexels.com/photo/side-view-of-spiral-bound-calendar-in-may-29509495/"
+    },
+    {
+      "post": "carousel-5",
+      "query": "person typing message on phone",
+      "photographer": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/person-s-hand-showing-text-messages-on-cellphone-6669784/"
+    },
+    {
+      "post": "carousel-6",
+      "query": "pen and checklist on desk",
+      "photographer": "Jakub Zerdzicki",
+      "url": "https://www.pexels.com/photo/efficient-office-workspace-featuring-task-planning-38791403/"
+    },
+    {
+      "post": "carousel-7",
+      "query": "small business owner smiling workshop",
+      "photographer": "Gustavo Fring",
+      "url": "https://www.pexels.com/photo/positive-male-artisan-with-cloth-rolls-in-studio-4173275/"
+    }
   ]
 }
