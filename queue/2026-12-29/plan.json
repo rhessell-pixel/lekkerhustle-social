@@ -10,5 +10,13 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "person texting on smartphone cafe",
+      "photographer": "Pavel Danilyuk",
+      "url": "https://www.pexels.com/photo/person-wearing-blue-face-mask-using-a-mobile-phone-6025207/"
+    }
   ]
 }
