@@ -1,0 +1,27 @@
+{
+ "reel1": {
+  "photo": "hands counting cash invoice desk",
+  "frames": [
+   {"s": "Wednesday money", "b": "Buying materials before the customer has", "h": "PAID?", "u": ""},
+   {"s": "The risk", "b": "You carry the cost", "h": "AND THE RISK", "u": "If they cancel, the stock is yours"},
+   {"s": "The fix", "b": "Ask for a", "h": "DEPOSIT FIRST", "u": "Before you buy or start"},
+   {"s": "Say it in writing", "b": "Put the deposit and balance", "h": "IN YOUR QUOTE", "u": "Amount, date and how to pay"},
+   {"s": "Free tip", "b": "Save this before your next job", "h": "", "u": ""}
+  ],
+  "caption": "Buying materials before the customer has paid a cent? That is your money at risk.\n\nFor jobs where you buy materials, ask for a deposit before you start. Put the deposit, the balance and the payment dates in your written quote so nobody is surprised.\n\nSave this for your next quote.\n\n#smallbusinessSA #entrepreneurSA #moneytips #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "notebook list on desk morning",
+  "slides": [
+   {"kind": "cover", "small": "Getting customers", "big": "Track your first", "hl": "30 DAYS", "sub": "5 columns. One notebook. Swipe.", "photo": "notebook list on desk morning"},
+   {"n": 1, "tag": "Start", "title": "One row per person", "head": "Write down everyone you contact", "body": "A notebook or a spreadsheet is enough.", "photo": "open notebook pen"},
+   {"n": 2, "tag": "Column", "title": "How you found them", "head": "Name and where they came from", "body": "It shows which channel brings people.", "photo": "friends chatting phone cafe"},
+   {"n": 3, "tag": "Column", "title": "Follow up dates", "head": "First message and last follow-up", "body": "Nobody falls through the gaps.", "photo": "wall calendar pen"},
+   {"n": 4, "tag": "Column", "title": "Quote sent", "head": "Note if you sent a quote, and the price", "body": "You see how often you win the job.", "photo": "person writing quote laptop"},
+   {"n": 5, "tag": "Column", "title": "The result", "head": "Yes, no or later", "body": "It tells you if the offer or price is the problem.", "photo": "tick checklist pencil"},
+   {"n": 6, "tag": "Day 30", "title": "Count it up", "head": "Contacted, replied, quoted, paid", "body": "Many replies but few sales? Look at your price or offer.", "photo": "calculator notebook desk"},
+   {"kind": "cta", "small": "Free guides", "big": "Start your list", "hl": "TODAY", "sub": "Free guides: link in bio", "photo": "person smiling holding phone workshop"}
+  ],
+  "caption": "Not sure why customers are not buying? Count first, guess later.\n\nKeep one row per person you contact: where you found them, when you followed up, whether you sent a quote and the result. After 30 days, count how many replied, got a quote and paid. The numbers show you where to fix things.\n\nFree guides: link in bio.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ }
+}
