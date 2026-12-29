@@ -27,5 +27,61 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "hands counting cash invoice desk",
+      "photographer": "Pavel Danilyuk",
+      "url": "https://www.pexels.com/photo/close-up-shot-of-a-person-counting-money-7654163/"
+    },
+    {
+      "post": "carousel",
+      "query": "notebook list on desk morning",
+      "photographer": "Michaela St",
+      "url": "https://www.pexels.com/photo/a-coffee-and-a-notebook-on-a-table-20502052/"
+    },
+    {
+      "post": "carousel-2",
+      "query": "open notebook pen",
+      "photographer": "Cup of  Couple",
+      "url": "https://www.pexels.com/photo/notebooks-with-pen-and-scissors-7657377/"
+    },
+    {
+      "post": "carousel-3",
+      "query": "friends chatting phone cafe",
+      "photographer": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/women-looking-at-the-screen-of-a-cellphone-9543917/"
+    },
+    {
+      "post": "carousel-4",
+      "query": "wall calendar pen",
+      "photographer": "Ralf Ruppert",
+      "url": "https://www.pexels.com/photo/close-up-of-a-spiral-bound-calendar-with-a-pen-40557775/"
+    },
+    {
+      "post": "carousel-5",
+      "query": "person writing quote laptop",
+      "photographer": "Binti Malu",
+      "url": "https://www.pexels.com/photo/person-working-on-computer-17579540/"
+    },
+    {
+      "post": "carousel-6",
+      "query": "tick checklist pencil",
+      "photographer": "Tara Winstead",
+      "url": "https://www.pexels.com/photo/red-check-mark-over-black-box-8850706/"
+    },
+    {
+      "post": "carousel-7",
+      "query": "calculator notebook desk",
+      "photographer": "Skylar Kang",
+      "url": "https://www.pexels.com/photo/office-supplies-and-notebook-on-desk-6368842/"
+    },
+    {
+      "post": "carousel-8",
+      "query": "person smiling holding phone workshop",
+      "photographer": "nappy",
+      "url": "https://www.pexels.com/photo/woman-smiling-while-texting-3602931/"
+    }
   ]
 }
