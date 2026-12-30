@@ -10,5 +10,13 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "craftsman workshop workbench",
+      "photographer": "Anna Shvets",
+      "url": "https://www.pexels.com/photo/focused-craftsman-working-at-router-table-5711766/"
+    }
   ]
 }
