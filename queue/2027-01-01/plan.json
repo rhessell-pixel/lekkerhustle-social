@@ -26,5 +26,55 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "person checking website on phone",
+      "photographer": "VAZHNIK",
+      "url": "https://www.pexels.com/photo/a-person-holding-a-mobile-phone-7563461/"
+    },
+    {
+      "post": "carousel",
+      "query": "happy customer talking to shop owner",
+      "photographer": "Mizuno K",
+      "url": "https://www.pexels.com/photo/woman-ordering-coffee-in-cafe-13735967/"
+    },
+    {
+      "post": "carousel-2",
+      "query": "hands holding thank you card",
+      "photographer": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/a-person-holding-a-signage-7563652/"
+    },
+    {
+      "post": "carousel-3",
+      "query": "person typing message on phone",
+      "photographer": "Anna Pou",
+      "url": "https://www.pexels.com/photo/person-holding-blue-pen-while-using-mobile-phone-8132426/"
+    },
+    {
+      "post": "carousel-4",
+      "query": "signing paper at desk",
+      "photographer": "Pixabay",
+      "url": "https://www.pexels.com/photo/selective-focus-photography-of-person-signing-on-paper-261621/"
+    },
+    {
+      "post": "carousel-5",
+      "query": "shop window sign small business",
+      "photographer": "Kevin Bidwell",
+      "url": "https://www.pexels.com/photo/blue-and-white-come-in-we-re-open-signboard-1376412/"
+    },
+    {
+      "post": "carousel-6",
+      "query": "notebook and pen on table",
+      "photographer": "Budget Bizar",
+      "url": "https://www.pexels.com/photo/minimalist-workspace-with-notebook-and-chair-33741339/"
+    },
+    {
+      "post": "carousel-7",
+      "query": "smiling market stall owner",
+      "photographer": "michael dimartino",
+      "url": "https://www.pexels.com/photo/a-woman-sitting-at-a-food-stall-at-a-market-and-holding-money-in-her-hand-19738479/"
+    }
   ]
 }
