@@ -1,0 +1,30 @@
+{
+  "posts": [
+    {
+      "slot": 3,
+      "time": "12:07",
+      "type": "carousel",
+      "mode": "auto",
+      "files": [
+        "post3-01.jpg",
+        "post3-02.jpg",
+        "post3-03.jpg",
+        "post3-04.jpg",
+        "post3-05.jpg",
+        "post3-06.jpg",
+        "post3-07.jpg"
+      ],
+      "caption": "post3.txt"
+    },
+    {
+      "slot": 1,
+      "time": "19:02",
+      "type": "reel",
+      "mode": "auto",
+      "files": [
+        "post1.mp4"
+      ],
+      "caption": "post1.txt"
+    }
+  ]
+}

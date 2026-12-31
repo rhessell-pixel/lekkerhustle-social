@@ -1,0 +1,26 @@
+{
+ "reel1": {
+  "photo": "person checking website on phone",
+  "frames": [
+   {"s": "Friday: getting found online", "b": "A stranger opens your page. You have", "h": "10 SECONDS", "u": "Will they know what to do?"},
+   {"s": "1", "b": "Say what you do", "h": "IN PLAIN WORDS", "u": "A clear headline, not a slogan"},
+   {"s": "2", "b": "Name the town", "h": "YOU SERVE", "u": "Customers want to know you can reach them"},
+   {"s": "3", "b": "Add a button to", "h": "CALL OR WHATSAPP", "u": "Make it easy to tap on a phone"},
+   {"s": "Start the year right", "b": "Check your page on your own phone.", "h": "FREE GUIDES: LINK IN BIO", "u": ""}
+  ],
+  "caption": "Someone lands on your website. Do they know in 10 seconds what you do, where you work and how to reach you?\n\nCheck three things: a clear headline, your town or area, and a button to call or WhatsApp you. Then open the page on your own phone and see what a customer sees.\n\nFree guides: link in bio.\n\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "happy customer talking to shop owner",
+  "slides": [
+   {"kind": "cover", "photo": "happy customer talking to shop owner", "small": "Getting customers", "big": "Customer words that", "hl": "BUILD TRUST", "sub": "5 steps to honest testimonials"},
+   {"n": 1, "photo": "hands holding thank you card", "tag": "Step 1", "title": "ASK AT THE RIGHT TIME", "head": "Ask soon after they see the result.", "body": "The details are fresh and they are still happy."},
+   {"n": 2, "photo": "person typing message on phone", "tag": "Step 2", "title": "ASK SIMPLE QUESTIONS", "head": "What did you need? What went well?", "body": "Easier to answer than please give me a testimonial."},
+   {"n": 3, "photo": "signing paper at desk", "tag": "Step 3", "title": "GET PERMISSION", "head": "Say exactly what you will publish and where.", "body": "A private thank-you is not permission to post it."},
+   {"n": 4, "photo": "shop window sign small business", "tag": "Step 4", "title": "KEEP THEIR WORDS", "head": "Use their real words, not your edits.", "body": "Never write one yourself or change what they said."},
+   {"n": 5, "photo": "notebook and pen on table", "tag": "Step 5", "title": "KEEP A RECORD", "head": "Save the message and their yes.", "body": "Note the date and where you showed it."},
+   {"kind": "cta", "photo": "smiling market stall owner", "small": "Honest proof wins trust", "big": "Save this for your", "hl": "NEXT HAPPY CUSTOMER", "sub": "Save this post"}
+  ],
+  "caption": "Want strangers to trust you faster? Let happy customers speak.\n\nAsk soon after the job, keep the questions simple, get clear permission before you publish, and use their real words. Never write testimonials yourself.\n\nSave this for your next happy customer.\n\n#smallbusinessSA #entrepreneurSA #moneytips #lekkerhustle"
+ }
+}
