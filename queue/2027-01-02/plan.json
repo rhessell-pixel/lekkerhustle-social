@@ -10,5 +10,13 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "baker decorating cake kitchen",
+      "photographer": "SHVETS production",
+      "url": "https://www.pexels.com/photo/crop-woman-decorating-cake-with-berries-7525170/"
+    }
   ]
 }
