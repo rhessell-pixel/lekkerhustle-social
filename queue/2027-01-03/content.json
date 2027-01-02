@@ -1,0 +1,28 @@
+{
+ "reel1": {
+  "photo": "quiet shop owner waiting counter",
+  "frames": [
+   {"s": "Sunday question", "b": "Quiet phone this week?", "h": "DO THIS BEFORE YOU PANIC", "u": "Slow weeks happen to everyone."},
+   {"s": "Step 1", "b": "Look at the cash", "h": "WRITE IT ALL DOWN", "u": "What you have, what is owed, what must be paid."},
+   {"s": "Step 2", "b": "Find the reason", "h": "BEFORE YOU DROP PRICES", "u": "Season, visibility, slow replies or no contact?"},
+   {"s": "Step 3", "b": "Message 3 past customers", "h": "EVERY DAY", "u": "People who already know your work."},
+   {"s": "Step 4", "b": "Make the day small", "h": "TICK IT OFF", "u": "Finished actions count, even with no sale."},
+   {"s": "Your turn", "b": "What do you do in a", "h": "SLOW WEEK?", "u": "Comment below"}
+  ],
+  "caption": "Quiet phone this week? Do this before you panic.\nStart with the numbers: what you have, what you are owed and what must be paid. Then look for the reason, message a few past customers and finish a short list of small actions each day.\nWhat do you do in a slow week? Comment below.\n#smallbusinessSA #entrepreneurSA #startupSA #lekkerhustle"
+ },
+ "carousel": {
+  "photo": "new year planner desk coffee",
+  "slides": [
+   {"kind": "cover", "small": "New year, new business", "big": "Your first year in business,", "hl": "MONTH BY MONTH", "sub": "A simple plan to save."},
+   {"n": 1, "tag": "Month 1", "title": "TEST THE OFFER", "head": "Get a real buyer", "body": "Someone outside your close circle pays or puts down a deposit.", "photo": "handing over payment small shop"},
+   {"n": 2, "tag": "Month 2", "title": "SET UP YOUR RECORDS", "head": "Write down every sale", "body": "Keep every receipt and every expense.", "photo": "notebook pen receipts desk"},
+   {"n": 3, "tag": "Month 3", "title": "CHECK YOUR COSTS", "head": "Know your cost per sale", "body": "Find your most common problem and fix it.", "photo": "calculator coins table"},
+   {"n": 4, "tag": "Month 4", "title": "BE EASY TO FIND", "head": "Keep your details current", "body": "Hours, area, prices and contact details should all be right.", "photo": "phone map search street"},
+   {"n": 5, "tag": "Month 5", "title": "BRING PEOPLE BACK", "head": "Follow up politely", "body": "Build a simple routine for repeat customers.", "photo": "friendly chat shop customer"},
+   {"n": 6, "tag": "Month 6", "title": "HALF-YEAR REVIEW", "head": "Keep, change or drop", "body": "Decide on each product or service using your records.", "photo": "checklist pen clipboard"},
+   {"kind": "cta", "small": "Months 7 to 12 are about", "big": "Better numbers and", "hl": "REPEATABLE WORK", "sub": "Save this and start your month 1 today."}
+  ],
+  "caption": "Starting a business this year? Here is a simple first-year plan, month by month.\nMonth 1 is about proving someone will pay. Month 2 is records. By month 6 you review what to keep, change or drop. Later months cover pricing, suppliers and writing down how you work.\nSave this and start your month 1 today.\n#smallbusinessSA #startupSA #entrepreneurSA #lekkerhustle"
+ }
+}
