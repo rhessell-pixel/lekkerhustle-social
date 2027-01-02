@@ -27,5 +27,55 @@
       ],
       "caption": "post1.txt"
     }
+  ],
+  "photos": [
+    {
+      "post": "reel1",
+      "query": "quiet shop owner waiting counter",
+      "photographer": "Utkucan G\u00fcl\u00fcncehan",
+      "url": "https://www.pexels.com/photo/jewelry-storefront-display-with-shopkeeper-inside-41351080/"
+    },
+    {
+      "post": "carousel",
+      "query": "new year planner desk coffee",
+      "photographer": "Matheus Bertelli",
+      "url": "https://www.pexels.com/photo/minimalist-office-desk-with-2025-notebook-29509448/"
+    },
+    {
+      "post": "carousel-2",
+      "query": "handing over payment small shop",
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/person-holding-black-payment-terminal-beside-white-paper-bag-5239811/"
+    },
+    {
+      "post": "carousel-3",
+      "query": "notebook pen receipts desk",
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/person-writing-on-a-notebook-while-holding-money-5900184/"
+    },
+    {
+      "post": "carousel-4",
+      "query": "calculator coins table",
+      "photographer": "Polina Tankilevitch",
+      "url": "https://www.pexels.com/photo/a-mobile-phone-with-calculator-on-a-wooden-table-6927351/"
+    },
+    {
+      "post": "carousel-5",
+      "query": "phone map search street",
+      "photographer": "Ingo Joseph",
+      "url": "https://www.pexels.com/photo/person-using-google-maps-application-through-black-android-smartphone-35969/"
+    },
+    {
+      "post": "carousel-6",
+      "query": "friendly chat shop customer",
+      "photographer": "Vitaly Gariev",
+      "url": "https://www.pexels.com/photo/friendly-barista-serving-customer-in-coffee-shop-36729730/"
+    },
+    {
+      "post": "carousel-7",
+      "query": "checklist pen clipboard",
+      "photographer": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/checklist-on-a-clipboard-8293635/"
+    }
   ]
 }
